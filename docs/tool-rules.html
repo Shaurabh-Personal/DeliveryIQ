@@ -53,18 +53,18 @@ ul.q{padding-left:18px}ul.q li{margin:3px 0}
 </style></head><body><header><span class=brand>Shaurabh Kumar Singh, PMP</span><nav><a href="index.html">Home</a><a href="deliveryiq.html">DeliveryIQ</a><a href="decide.html">Make the call</a><a href="evaluation.html">AI evaluation</a><a href="incident.html">Incident</a><a href="case-studies.html">Case studies</a><a href="tools.html" class=on>Toolkit</a><a href="project.html">Project management</a><a href="evidence.html">Evidence</a></nav></header><main><div class=panel><h1>Project management tools</h1>
 <p>Ten command-line tools for routine project management work. Each reads a file you already have and writes a first draft for you to review.</p>
 <table><thead><tr><th>Tool</th><th>Run it on the sample data</th></tr></thead><tbody>
-<tr><td><a href="source.html">Status report writer</a></td><td><code>python tools/status-report/status_report.py tools/status-report/sample-data/issues.csv --as-of 2027-01-15</code></td></tr>
-<tr><td><a href="source.html">Meeting notes to actions</a></td><td><code>python tools/meeting-actions/meeting_actions.py tools/meeting-actions/sample-data/2027-01-14-steering-review.md</code></td></tr>
-<tr><td><a href="source.html">Risk register assistant</a></td><td><code>python tools/risk-register/risk_register.py tools/risk-register/sample-data/project-brief.md</code></td></tr>
-<tr><td><a href="source.html">Scope change analyzer</a></td><td><code>python tools/scope-change/scope_change.py tools/scope-change/sample-data/baseline.json tools/scope-change/sample-data/change-request.json</code></td></tr>
-<tr><td><a href="source.html">Earned value tracker</a></td><td><code>python tools/earned-value/earned_value.py tools/earned-value/sample-data/plan.csv --as-of 2027-01-15</code></td></tr>
-<tr><td><a href="source.html">Capacity and allocation planner</a></td><td><code>python tools/capacity-planner/capacity_planner.py tools/capacity-planner/sample-data --from 2027-01-18 --what-if tools/capacity-planner/sample-data/new-project.json</code></td></tr>
-<tr><td><a href="source.html">Cross-team dependency map</a></td><td><code>python tools/dependency-map/dependency_map.py tools/dependency-map/sample-data/dependencies.csv --as-of 2027-01-15</code></td></tr>
-<tr><td><a href="source.html">Estimate calibration</a></td><td><code>python tools/estimate-calibration/estimate_calibration.py tools/estimate-calibration/sample-data/history.csv --estimate 9 --type Integration</code></td></tr>
-<tr><td><a href="source.html">Lessons-learned miner</a></td><td><code>python tools/lessons-learned/lessons_learned.py tools/lessons-learned/sample-data/retros</code></td></tr>
-<tr><td><a href="source.html">Project control room</a></td><td><code>python tools/control-room/control_room.py tools/control-room/sample-data/project.json</code></td></tr>
+<tr><td><a href="https://github.com/Shaurabh-Personal/DeliveryIQ/tree/main/tools/status-report">Status report writer</a></td><td><code>python tools/status-report/status_report.py tools/status-report/sample-data/issues.csv --as-of 2027-01-15</code></td></tr>
+<tr><td><a href="https://github.com/Shaurabh-Personal/DeliveryIQ/tree/main/tools/meeting-actions">Meeting notes to actions</a></td><td><code>python tools/meeting-actions/meeting_actions.py tools/meeting-actions/sample-data/2027-01-14-steering-review.md</code></td></tr>
+<tr><td><a href="https://github.com/Shaurabh-Personal/DeliveryIQ/tree/main/tools/risk-register">Risk register assistant</a></td><td><code>python tools/risk-register/risk_register.py tools/risk-register/sample-data/project-brief.md</code></td></tr>
+<tr><td><a href="https://github.com/Shaurabh-Personal/DeliveryIQ/tree/main/tools/scope-change">Scope change analyzer</a></td><td><code>python tools/scope-change/scope_change.py tools/scope-change/sample-data/baseline.json tools/scope-change/sample-data/change-request.json</code></td></tr>
+<tr><td><a href="https://github.com/Shaurabh-Personal/DeliveryIQ/tree/main/tools/earned-value">Earned value tracker</a></td><td><code>python tools/earned-value/earned_value.py tools/earned-value/sample-data/plan.csv --as-of 2027-01-15</code></td></tr>
+<tr><td><a href="https://github.com/Shaurabh-Personal/DeliveryIQ/tree/main/tools/capacity-planner">Capacity and allocation planner</a></td><td><code>python tools/capacity-planner/capacity_planner.py tools/capacity-planner/sample-data --from 2027-01-18 --what-if tools/capacity-planner/sample-data/new-project.json</code></td></tr>
+<tr><td><a href="https://github.com/Shaurabh-Personal/DeliveryIQ/tree/main/tools/dependency-map">Cross-team dependency map</a></td><td><code>python tools/dependency-map/dependency_map.py tools/dependency-map/sample-data/dependencies.csv --as-of 2027-01-15</code></td></tr>
+<tr><td><a href="https://github.com/Shaurabh-Personal/DeliveryIQ/tree/main/tools/estimate-calibration">Estimate calibration</a></td><td><code>python tools/estimate-calibration/estimate_calibration.py tools/estimate-calibration/sample-data/history.csv --estimate 9 --type Integration</code></td></tr>
+<tr><td><a href="https://github.com/Shaurabh-Personal/DeliveryIQ/tree/main/tools/lessons-learned">Lessons-learned miner</a></td><td><code>python tools/lessons-learned/lessons_learned.py tools/lessons-learned/sample-data/retros</code></td></tr>
+<tr><td><a href="https://github.com/Shaurabh-Personal/DeliveryIQ/tree/main/tools/control-room">Project control room</a></td><td><code>python tools/control-room/control_room.py tools/control-room/sample-data/project.json</code></td></tr>
 </tbody></table>
-<p>Run all ten and refresh <a href="source.html"><code>/sample-outputs</code></a>: <code>python tools/run_demo.py</code></p>
+<p>Run all ten and refresh <a href="https://github.com/Shaurabh-Personal/DeliveryIQ/tree/main/sample-outputs"><code>/sample-outputs</code></a>: <code>python tools/run_demo.py</code></p>
 <p>Run the tests: <code>python -m unittest discover -s tools/tests -v</code></p>
 <p>Requirements: Python 3.9 or later. No packages to install. Run the commands from the repository root.</p>
 <h2>What each tool does, and the rule behind it</h2>
@@ -82,7 +82,7 @@ ul.q{padding-left:18px}ul.q li{margin:3px 0}
 </ul>
 <p><strong>Risk register assistant.</strong> Reads a project brief and drafts a RAID log.</p>
 <ul>
-<li>It matches the brief against a library of twelve common project risk patterns in <a href="source.html"><code>risk_library.json</code></a>, which you can edit.</li>
+<li>It matches the brief against a library of twelve common project risk patterns in <a href="https://github.com/Shaurabh-Personal/DeliveryIQ/blob/main/tools/risk-register/risk_library.json"><code>risk_library.json</code></a>, which you can edit.</li>
 <li>Each risk is scored as probability times impact on 1 to 5 scales: 15 or more is High, 8 to 14 Medium, under 8 Low.</li>
 <li>Each risk quotes the sentence that triggered it, with a response and an early warning sign.</li>
 <li>It also lists what the brief leaves out, such as budget or an out-of-scope statement.</li>
@@ -120,7 +120,7 @@ ul.q{padding-left:18px}ul.q li{margin:3px 0}
 </ul>
 <p><strong>Lessons-learned miner.</strong> Reads retrospective notes across releases and counts recurring problems.</p>
 <ul>
-<li>Problems are matched to themes by keyword from <a href="source.html"><code>themes.json</code></a>, which you can edit. A theme seen in three or more retrospectives is recurring.</li>
+<li>Problems are matched to themes by keyword from <a href="https://github.com/Shaurabh-Personal/DeliveryIQ/blob/main/tools/lessons-learned/themes.json"><code>themes.json</code></a>, which you can edit. A theme seen in three or more retrospectives is recurring.</li>
 <li>Trend compares the first half of the retrospectives with the second half.</li>
 <li>Actions that share most of their key words across two retrospectives are reported as agreed more than once.</li>
 <li>Anything the keywords do not recognise is listed separately so that it is not lost.</li>
@@ -166,7 +166,7 @@ ul.q{padding-left:18px}ul.q li{margin:3px 0}
 </ol>
 <p><code>.env</code> is in <code>.gitignore</code>, so the keys are not committed. Never put a key in a script, a README or a chat.</p>
 <ul>
-<li>The shared code is in <a href="source.html"><code>ai_assist.py</code></a>. It uses only the Python standard library.</li>
+<li>The shared code is in <a href="https://github.com/Shaurabh-Personal/DeliveryIQ/blob/main/tools/ai_assist.py"><code>ai_assist.py</code></a>. It uses only the Python standard library.</li>
 <li>Each provider has a default model, shown by <code>check_ai.py</code>. Override it in <code>.env</code> with <code>PM_GEMINI_MODEL</code>, <code>PM_NVIDIA_MODEL</code>, <code>PM_OPENAI_MODEL</code> or <code>PM_CLAUDE_MODEL</code>. Token Harbor is a gateway to many models and has no default: set <code>PM_TOKENHARBOR_MODEL</code>.</li>
 <li><strong>Model fallback.</strong> A model setting can be a comma-separated list. A busy model is retried; if it stays busy, is over its rate limit or is not available, the next model in the list is used and the tool says which one answered. Gemini defaults to <code>gemini-3.5-flash</code>, then <code>gemini-3.5-flash-lite</code>, then <code>gemini-3-flash-preview</code>. NVIDIA defaults to <code>nvidia/nemotron-3-ultra-550b-a55b</code>, then <code>nvidia/nemotron-3.5-lightning-30b-a3b</code>.</li>
 <li><strong>Last fallback is the rules.</strong> If no model answers, or a key is missing, the tool prints the reason and still produces the rule-based result.</li>
@@ -179,4 +179,4 @@ ul.q{padding-left:18px}ul.q li{margin:3px 0}
 <li>The rules are deliberately simple so they can be explained and tuned. They support a project manager's judgment and do not replace it.</li>
 <li>The meeting, risk and lessons-learned tools match patterns in text, so they miss items phrased in unusual ways. Read the source once before sending the result.</li>
 <li>The earned value and capacity figures are only as good as the percent complete and allocations entered.</li>
-</ul></div><footer>Shaurabh Kumar Singh &middot; <a href='mailto:shaurabh.0805@gmail.com'>shaurabh.0805@gmail.com</a> &middot; <a href='source.html'>Source code</a><br>Tool and evaluation results on this site come from an invented sample project. Career figures are from my own work. Every result is labelled measured, simulated, target or not evaluated.</footer></main></body></html>
+</ul></div><footer>Shaurabh Kumar Singh &middot; <a href='mailto:shaurabh.0805@gmail.com'>shaurabh.0805@gmail.com</a> &middot; <a href='https://github.com/Shaurabh-Personal/DeliveryIQ'>Source code</a><br>Tool and evaluation results on this site come from an invented sample project. Career figures are from my own work. Every result is labelled measured, simulated, target or not evaluated.</footer></main></body></html>

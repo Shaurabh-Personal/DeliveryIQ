@@ -149,6 +149,11 @@ class Website(unittest.TestCase):
                 target = os.path.normpath(os.path.join(self.tmp.name, os.path.dirname(rel), href.split("#")[0].split("?")[0]))
                 self.assertTrue(os.path.exists(target), f"{rel} links to {href}")
 
+    def test_project_page_opens_each_document_on_the_site(self):
+        page = read("docs/project.html")
+        for name in ("charter", "backlog", "raid", "decision-log", "release-checklist"):
+            self.assertIn(f'href="project/{name}.html"', page, name)
+
     def test_no_link_needs_access_to_a_private_repository(self):
         if build.SOURCE_PUBLIC:
             self.skipTest("the repository is public")

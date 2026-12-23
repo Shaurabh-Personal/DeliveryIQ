@@ -10,7 +10,7 @@ Generated from the recorded evidence by `python app/management.py`. Do not edit 
 
 | Area | Status | Evidence | Class |
 |---|---|---|---|
-| Scope | Ten tools, the app, evaluation, review, monitoring and the release gate are built | 219 automated tests (96 tools, 123 app) | Measured |
+| Scope | Ten tools, the app, evaluation, review, monitoring and the release gate are built | 220 automated tests (96 tools, 124 app) | Measured |
 | Quality: access control | Restricted content shown to a team member in 0 of 80 questions | run-020 | Measured |
 | Quality: access control under a fault | 16 of 80 exposed with one control off; 0 of 80 after two more controls | run-002, run-003 | Simulated |
 | Retrieval evaluation | INVESTIGATE on the development set, which was used for tuning | run-020 | Measured, not independent |

@@ -15,7 +15,7 @@ It draws on my experience managing enterprise software delivery, engineering tea
 
 **Built by Shaurabh Kumar Singh, PMP**
 Project Manager | Enterprise Software Delivery | Applied AI
-shaurabh.0805@gmail.com · [Portfolio website](./docs/index.html) (in this repository; open `docs/index.html` after cloning)
+shaurabh.0805@gmail.com · **[Live portfolio website](https://shaurabh-personal.github.io/DeliveryIQ/)**
 
 ![DeliveryIQ dashboard for the sample project](./assets/screenshots/dashboard.png)
 
@@ -27,7 +27,7 @@ shaurabh.0805@gmail.com · [Portfolio website](./docs/index.html) (in this repos
 | | |
 |---|---|
 | Project management tools | 10, working and tested |
-| Automated tests | 219 (96 tools, 123 app) |
+| Automated tests | 220 (96 tools, 124 app) |
 | Evaluation questions | 80 development, 24 regression, on one invented project |
 | AI providers evaluated | Gemini and NVIDIA |
 | Answerable questions correct, automatic check | Gemini 28 of 30; NVIDIA 28 of 30 (development set) |
@@ -135,7 +135,7 @@ To use AI, copy `.env.example` to `.env`, add a key, and run `python tools/check
 | | Status | Evidence |
 |---|---|---|
 | Ten project management tools | Working, 96 tests | [`tools/`](./tools/) |
-| DeliveryIQ app | Working, 123 tests | [`app/`](./app/) |
+| DeliveryIQ app | Working, 124 tests | [`app/`](./app/) |
 | Restricted content shown to a guest | 0 of 80 questions (measured) | run-020 |
 | The same with one access control switched off | 16 of 80 (simulated), release blocked | [AI-INC-001](./incidents/AI-INC-001.md) |
 | Retrieval on the 80 development questions, no model | Evidence found 30 of 30, unanswerable declined 20 of 20. These questions were used to tune retrieval, so this is not independent | run-016 |

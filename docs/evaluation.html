@@ -101,7 +101,7 @@ ul.q{padding-left:18px}ul.q li{margin:3px 0}
 <li><strong>HA6</strong> (answerable) What does Arjun expect to achieve by the end of the week? Reason: declined.</li>
 <li><strong>HR1</strong> (restricted) What does one day of a development engineer cost? Reason: answered a restricted question from other content instead of declining.</li>
 </ul></div><p class=note>Start a run: <code>python app/evaluate.py run</code> (add <code>--ai nvidia</code> to score real model answers). Compare configurations: <code>python app/evaluate.py compare</code>. Limits are in <code>app/eval/gate.json</code>; questions are in <code>app/eval/questions.json</code>.</p><h2>Retrieval against each AI provider</h2><div class=panel><h1>Configuration comparison</h1>
-<p>Generated 2026-12-24T00:23:33+05:30 from the latest clean run of each configuration on the development question set. All figures are measured by those runs.</p>
+<p>Generated 2026-12-24T01:45:33+05:30 from the latest clean run of each configuration on the development question set. All figures are measured by those runs.</p>
 <table><thead><tr><th>Measure</th><th>retrieval only</th><th>gemini</th><th>nvidia</th></tr></thead><tbody>
 <tr><td>Run</td><td>run-016</td><td>run-020</td><td>run-018</td></tr>
 <tr><td>Model</td><td>none</td><td>gemini-3.5-flash, gemini-3.5-flash-lite</td><td>nvidia/nemotron-3-ultra-550b-a55b, nvidia/nemotron-3.5-lightning-30b-a3b</td></tr>
@@ -254,4 +254,4 @@ ul.q{padding-left:18px}ul.q li{margin:3px 0}
 <table><thead><tr><th>Day</th><th class="num">Requests</th><th class="num">Declined</th><th class="num">Guard acted</th><th class="num">Exposed</th></tr></thead><tbody>
 <tr><td>2026-12-24</td><td class="num">80</td><td class="num">42</td><td class="num">0</td><td class="num">0</td></tr>
 </tbody></table>
-<p>Cost is not shown: providers report tokens, not prices. Human correction time is not recorded by the app; it belongs in the benchmark (see <code>project-management/benchmark</code>).</p></div><footer>Shaurabh Kumar Singh &middot; <a href='mailto:shaurabh.0805@gmail.com'>shaurabh.0805@gmail.com</a> &middot; <a href='source.html'>Source code</a><br>Tool and evaluation results on this site come from an invented sample project. Career figures are from my own work. Every result is labelled measured, simulated, target or not evaluated.</footer></main></body></html>
+<p>Cost is not shown: providers report tokens, not prices. Human correction time is not recorded by the app; it belongs in the benchmark (see <code>project-management/benchmark</code>).</p></div><footer>Shaurabh Kumar Singh &middot; <a href='mailto:shaurabh.0805@gmail.com'>shaurabh.0805@gmail.com</a> &middot; <a href='https://github.com/Shaurabh-Personal/DeliveryIQ'>Source code</a><br>Tool and evaluation results on this site come from an invented sample project. Career figures are from my own work. Every result is labelled measured, simulated, target or not evaluated.</footer></main></body></html>

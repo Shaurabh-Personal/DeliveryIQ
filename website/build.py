@@ -34,9 +34,9 @@ import management   # noqa: E402
 NAME = "Shaurabh Kumar Singh"
 EMAIL = "shaurabh.0805@gmail.com"
 REPO = "https://github.com/Shaurabh-Personal/DeliveryIQ"
-# The source repository is private. While it is, a link to GitHub would be a dead end for a visitor,
-# so every source link goes to a page that says so. Set to True on the day the repository is made public.
-SOURCE_PUBLIC = False
+# While this is False, every source link goes to a page saying the repository is private.
+# The repository was made public on 24 December 2026.
+SOURCE_PUBLIC = True
 # Address of the recorded demonstration. While it is None, no "watch the demo" link is shown.
 DEMO_VIDEO = None
 NAV = [("index.html", "Home"), ("deliveryiq.html", "DeliveryIQ"), ("decide.html", "Make the call"),
@@ -466,9 +466,14 @@ def build(out=None):
                                        f"<p class=note>{closing}</p>", "index.html")))
 
     # ---- source: where links to code go while the repository is private
-    made.append(write("source.html", layout("Source code", "<h1>Source code</h1><div class=panel><p>The source repository for this project is private at present. "
-                                            f"I am glad to give read access or walk through the code on a call: <a href='mailto:{EMAIL}'>{EMAIL}</a>.</p>"
-                                            "<p>What you can inspect on this site without it:</p><ul>"
+    made.append(write("source.html", layout("Source code", "<h1>Source code</h1><div class=panel>"
+                                            + (f"<p>The source code is public: <a href='{REPO}'>{REPO.replace('https://', '')}</a>. "
+                                               f"I am glad to walk through it on a call: <a href='mailto:{EMAIL}'>{EMAIL}</a>.</p>"
+                                               "<p>What you can inspect on this site without reading code:</p><ul>" if SOURCE_PUBLIC else
+                                               "<p>The source repository for this project is private at present. "
+                                               f"I am glad to give read access or walk through the code on a call: <a href='mailto:{EMAIL}'>{EMAIL}</a>.</p>"
+                                               "<p>What you can inspect on this site without it:</p><ul>") +
+                                            "" 
                                             "<li><a href='tool-rules.html'>The rule behind every tool</a> and <a href='tools.html'>the recorded output of each</a></li>"
                                             "<li><a href='evaluation.html'>Every evaluation run</a>, question by question</li>"
                                             "<li><a href='evidence.html'>The evidence centre</a>, including test results</li>"
@@ -578,7 +583,7 @@ def build(out=None):
             title = md.splitlines()[0].lstrip("# ")
             made.append(write(page, layout(title, f"<p class=note><a href='../project.html'>Project management</a> / {esc(title)}</p>"
                                            f"<div class=panel>{mdhtml.render(md, link_map=sub_link(source_folder))}</div>", "project.html", 1)))
-    made.append(write("project.html", layout("Project management", f"<div class=panel>{mdhtml.render(read('project-management', 'README.md'), link_map=repo_link('.'))}</div>"
+    made.append(write("project.html", layout("Project management", f"<div class=panel>{mdhtml.render(read('project-management', 'README.md'), link_map=repo_link('project-management'))}</div>"
                                              .replace('href="project.html"', 'href="project.html"'), "project.html")))
 
     # ---- evidence

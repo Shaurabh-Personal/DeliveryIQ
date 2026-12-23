@@ -18,7 +18,7 @@ Six slides, about ten minutes. Each slide has one message; the bullets are its e
 
 - Ten tools where code does the arithmetic and AI only reads and writes text.
 - A document assistant with three independent access controls.
-- 219 automated tests. Runs on a laptop with Python alone.
+- 220 automated tests. Runs on a laptop with Python alone.
 
 ## Slide 3. Delivery progress
 

@@ -1,6 +1,6 @@
 # Evidence centre
 
-Generated 2026-12-24T00:23:33+05:30 by `python app/evidence.py` (Python 3.13.18 on Linux, app version 0.6.0, commit 378c40f).
+Generated 2026-12-24T01:45:33+05:30 by `python app/evidence.py` (Python 3.13.18 on Linux, app version 0.6.0, commit cd86fb5).
 
 Every result this repository reports is listed here with where it was recorded. Each evaluation run is one JSON file holding its date, configuration, question-set version, model, every question, the reply, the expected outcome and the pass or fail decision.
 
@@ -16,7 +16,7 @@ Every result this repository reports is listed here with where it was recorded. 
 | Suite | Tests | Result |
 |---|---:|---|
 | `tools/tests` | 96 | all passed |
-| `app/tests` | 123 | all passed |
+| `app/tests` | 124 | all passed |
 
 Detail: [test-results/latest.md](./test-results/latest.md)
 

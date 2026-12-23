@@ -1,11 +1,11 @@
 # Test results
 
-Run 2026-12-24T00:23:33+05:30 (Python 3.13.18 on Linux, app version 0.6.0, commit 378c40f).
+Run 2026-12-24T01:45:33+05:30 (Python 3.13.18 on Linux, app version 0.6.0, commit cd86fb5).
 
 | Suite | Tests | Result | Time |
 |---|---:|---|---:|
-| `tools/tests` | 96 | all passed | 3.210 s |
-| `app/tests` | 123 | all passed | 7.247 s |
+| `tools/tests` | 96 | all passed | 2.649 s |
+| `app/tests` | 124 | all passed | 6.610 s |
 
 Reproduce:
 
@@ -18,7 +18,7 @@ python -m unittest discover -s app/tests -v
 
 ```text
 ----------------------------------------------------------------------
-Ran 96 tests in 3.210s
+Ran 96 tests in 2.649s
 
 OK
 ```
@@ -27,7 +27,7 @@ OK
 
 ```text
 ----------------------------------------------------------------------
-Ran 123 tests in 7.247s
+Ran 124 tests in 6.610s
 
-OK
+OK (skipped=1)
 ```
