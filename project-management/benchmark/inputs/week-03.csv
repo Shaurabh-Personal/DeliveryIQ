@@ -1,0 +1,15 @@
+Issue key,Summary,Status,Priority,Assignee,Due Date,Workstream,Flagged
+BILL-101,Parallel run month one,Blocked,High,Dev C,2027-03-18,Data migration,Impediment
+BILL-102,Finance team training,To Do,High,Analyst A,2027-04-05,Integration,
+BILL-103,Tax rules configuration,To Do,Medium,Dev B,2027-04-04,Cutover,
+BILL-104,Migrate payment history,In Progress,Medium,Dev B,2027-03-10,Data migration,Impediment
+BILL-105,Payment gateway integration,To Do,High,Dev C,2027-03-15,Integration,
+BILL-106,Reconciliation report,Done,Highest,Dev C,2027-03-06,Cutover,
+BILL-107,Map legacy customer fields,Blocked,Low,QA B,2027-03-20,Data migration,Impediment
+BILL-108,Cutover rehearsal,To Do,Low,Designer A,2027-04-05,Integration,
+BILL-109,Archive legacy data,Done,Low,QA B,2027-03-13,Cutover,
+BILL-110,Decommission old servers,To Do,High,Analyst A,2027-03-24,Data migration,
+BILL-111,Parallel run month two,In Progress,Highest,,2027-03-26,Integration,
+BILL-112,Rollback plan,Done,High,QA A,2027-03-14,Cutover,
+BILL-113,Dunning letters,To Do,High,Dev A,2027-04-05,Data migration,
+BILL-114,Migrate open invoices,Done,Medium,QA B,2027-03-08,Integration,

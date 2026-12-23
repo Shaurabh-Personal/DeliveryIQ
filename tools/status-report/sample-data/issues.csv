@@ -1,0 +1,16 @@
+Issue key,Summary,Status,Priority,Assignee,Due Date,Workstream,Flagged
+DEMO-101,Collect device performance data,Done,High,Dev A,2027-01-06,Predictive model,
+DEMO-102,Train first failure-prediction model,Done,High,AI Eng A,2027-01-11,Predictive model,
+DEMO-103,Validate model against service history,In Progress,High,AI Eng A,2027-01-13,Predictive model,
+DEMO-104,Agree acceptance thresholds with field service,Blocked,Highest,AI Eng A,2027-01-14,Predictive model,Impediment
+DEMO-105,Handle missing sensor data,In Progress,Medium,AI Eng B,2027-01-20,Predictive model,
+DEMO-201,Design alert screen for service engineers,Done,Medium,Dev B,2027-01-08,Service application,
+DEMO-202,Build alert API,In Progress,High,Dev A,2027-01-19,Service application,
+DEMO-203,Integrate alerts with ticketing system,To Do,High,Dev A,2027-01-26,Service application,
+DEMO-204,Role-based access for service managers,To Do,Medium,Dev A,2027-01-28,Service application,
+DEMO-205,Audit log for alert decisions,To Do,Medium,Dev A,2027-01-29,Service application,
+DEMO-206,Offline mode for field tablets,To Do,Low,,2027-02-05,Service application,
+DEMO-301,Test plan and acceptance criteria,Done,High,QA A,2027-01-07,Testing and rollout,
+DEMO-302,Regression suite for alert flows,In Progress,Medium,QA A,2027-01-12,Testing and rollout,
+DEMO-303,Pilot site training material,To Do,Medium,QA B,2027-01-22,Testing and rollout,
+DEMO-304,Pilot rollout to two sites,To Do,High,QA B,2027-02-02,Testing and rollout,

@@ -1,0 +1,23 @@
+Item,Type,Estimate days,Actual days
+Login screen redesign,Feature,5,5.5
+Export to CSV,Feature,3,3
+Notification settings,Feature,4,5
+Search filters,Feature,6,6.5
+User profile page,Feature,4,3.5
+Bulk edit,Feature,8,10
+Payment gateway connection,Integration,8,13
+CRM sync,Integration,10,16
+Single sign-on,Integration,6,9
+Email service switch,Integration,4,5
+Reporting API link,Integration,7,12
+Warehouse feed,Integration,9,11
+Checkout regression suite,Testing,5,6
+Performance test setup,Testing,4,5
+Contract tests for payments,Testing,3,3
+Mobile smoke suite,Testing,4,4.5
+Accessibility checks,Testing,2,2.5
+Ticket classifier model,AI model,10,19
+Summary prompt tuning,AI model,5,8
+Evaluation dataset,AI model,6,7
+Database upgrade,Infrastructure,5,6
+Log pipeline move,Infrastructure,6,6

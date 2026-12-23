@@ -1,0 +1,21 @@
+{
+  "project": "Predictive maintenance pilot",
+  "as_of": "2027-01-15",
+  "deadline": "2027-02-02",
+  "contingency_days": 5,
+  "team": {"people": 7, "focus_factor": 0.7},
+  "budget": {"currency": "USD", "approved": 90000, "spent": 52000, "day_rate": 400},
+  "backlog": [
+    {"id": "DEMO-103", "title": "Validate model against service history", "estimate_days": 6, "priority": "must", "status": "in progress"},
+    {"id": "DEMO-104", "title": "Agree acceptance thresholds with field service", "estimate_days": 2, "priority": "must", "status": "in progress"},
+    {"id": "DEMO-105", "title": "Handle missing sensor data", "estimate_days": 5, "priority": "must", "status": "in progress"},
+    {"id": "DEMO-202", "title": "Build alert API", "estimate_days": 6, "priority": "must", "status": "in progress"},
+    {"id": "DEMO-203", "title": "Integrate alerts with ticketing system", "estimate_days": 8, "priority": "must", "status": "not started"},
+    {"id": "DEMO-204", "title": "Role-based access for service managers", "estimate_days": 4, "priority": "should", "status": "not started"},
+    {"id": "DEMO-205", "title": "Audit log for alert decisions", "estimate_days": 3, "priority": "should", "status": "not started"},
+    {"id": "DEMO-206", "title": "Offline mode for field tablets", "estimate_days": 7, "priority": "could", "status": "not started"},
+    {"id": "DEMO-302", "title": "Regression suite for alert flows", "estimate_days": 4, "priority": "must", "status": "in progress"},
+    {"id": "DEMO-303", "title": "Pilot site training material", "estimate_days": 3, "priority": "must", "status": "not started"},
+    {"id": "DEMO-304", "title": "Pilot rollout to two sites", "estimate_days": 4, "priority": "must", "status": "not started"}
+  ]
+}

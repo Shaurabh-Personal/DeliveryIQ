@@ -1,0 +1,155 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Risk register | Shaurabh Kumar Singh</title><meta name=description content='Shaurabh Kumar Singh, PMP. Project Manager for enterprise software and AI/ML projects.'><style>
+:root{--ink:#1b2430;--muted:#5d6b7c;--line:#dfe5ec;--bg:#f5f7fa;--card:#fff;--accent:#1f4e8c;
+--red:#b3261e;--redbg:#fde8e6;--amber:#8a5a00;--amberbg:#fff1d0;--green:#1b6b3a;--greenbg:#dff3e6;--grey:#4a5563;--greybg:#e8ecf1}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent)}header{background:#16263d;color:#fff;padding:14px 28px;display:flex;gap:28px;align-items:baseline;flex-wrap:wrap}
+header .brand{font-weight:700;font-size:18px;letter-spacing:.2px}header nav a{color:#c9d7ea;text-decoration:none;margin-right:18px}
+header nav a.on,header nav a:hover{color:#fff;border-bottom:2px solid #7fb0ee;padding-bottom:2px}
+main{max-width:1120px;margin:0 auto;padding:24px 28px 60px}h1{font-size:24px;margin:.2em 0 .5em}h2{font-size:18px;margin:1.6em 0 .5em}
+h3{font-size:15px;margin:1.2em 0 .4em}.sub{color:var(--muted);margin-top:-6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.card .k{color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.5px}.card .v{font-size:22px;font-weight:650;margin:2px 0}
+.card .d{color:var(--muted);font-size:13.5px}.card a{font-size:13.5px}
+.pill{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12.5px;font-weight:650}
+.RED,.BLOCKED,.FAIL{background:var(--redbg);color:var(--red)}.AMBER,.INVESTIGATE,.Simulated{background:var(--amberbg);color:var(--amber)}
+.GREEN,.PASS,.APPROVED,.Measured{background:var(--greenbg);color:var(--green)}.GREY,.INSUFFICIENT,.NOT,.SAMPLE{background:var(--greybg);color:var(--grey)}
+.RE-APPROVAL,.APPROVAL{background:var(--amberbg);color:var(--amber)}
+.PENDING,.Target{background:#e3ecfb;color:#1f4e8c}
+header nav a{white-space:nowrap;display:inline-block}
+form.fb{display:inline}form.fb button{background:#fff;color:var(--ink);border-color:#b8c4d2;padding:4px 10px;font-size:13px;margin-right:6px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 20px 16px;margin:14px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:#eef2f7;font-weight:600}td.num,th.num{text-align:right}pre{background:#0f1b2b;color:#e6edf5;padding:12px 14px;border-radius:6px;overflow:auto;font-size:13px}
+code{background:#eaeef3;padding:1px 5px;border-radius:4px;font-size:13px}pre code{background:none;padding:0}
+blockquote{margin:10px 0;padding:8px 14px;border-left:4px solid #b9c7d8;background:#f0f4f8;color:#33414f}
+li.sub{margin-left:22px;list-style:circle}form.ask{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+form.ask input[type=text]{flex:1;min-width:280px;padding:9px 11px;border:1px solid #b8c4d2;border-radius:6px;font:inherit}
+select,button{padding:8px 12px;border:1px solid #b8c4d2;border-radius:6px;font:inherit;background:#fff}
+button{background:var(--accent);color:#fff;border-color:var(--accent);cursor:pointer}.note{color:var(--muted);font-size:13.5px}
+.answer{font-size:16px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:6px;padding:12px 16px;margin:12px 0}
+.answer.refused{border-left-color:#8a96a5}.answer.withheld{border-left-color:var(--red)}
+.src{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin:8px 0}.src .h{font-weight:600}.src .m{color:var(--muted);font-size:13px}
+.src .x{white-space:pre-wrap;font-size:14px;margin-top:4px}footer{color:var(--muted);font-size:13px;margin-top:40px;border-top:1px solid var(--line);padding-top:12px}
+ul.q{padding-left:18px}ul.q li{margin:3px 0}
+
+.hero{background:linear-gradient(135deg,#13233a 0%,#1f3f6b 100%);color:#fff;padding:52px 28px 44px}.hero .in{max-width:1120px;margin:0 auto}
+.hero h1{font-size:38px;margin:0 0 4px;letter-spacing:-.3px}.hero .role{font-size:19px;color:#c9d7ea;margin:0 0 16px}.hero p{max-width:780px;color:#e3ebf5;font-size:17px}
+.hero a.btn{display:inline-block;margin:12px 10px 0 0;padding:10px 18px;border-radius:6px;background:#fff;color:#16263d;text-decoration:none;font-weight:650}
+.hero a.btn.alt{background:transparent;color:#fff;border:1px solid #8ea3bf}
+.stat .v{font-size:26px}.tag{display:inline-block;background:#e8eef6;color:#2a3f5c;border-radius:999px;padding:1px 10px;font-size:12.5px;margin:2px 4px 2px 0}
+.card h3{margin:.1em 0 .3em;font-size:16px}.card p{margin:.3em 0;color:#33414f;font-size:14.5px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:16px 0}
+.feat .card{border-top:4px solid var(--accent);padding:16px 18px 14px}.feat .n{font-size:13px;color:var(--muted);letter-spacing:1px}
+.feat h3{font-size:18px;margin:2px 0 6px}.feat .act{margin-top:10px;font-size:14px}.feat .act a{display:block;margin-top:3px}
+.banner{background:#fff7e0;border:1px solid #ead9a0;border-radius:6px;padding:8px 14px;font-size:13.5px;color:#5c4a12;margin:10px 0 18px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}.flow span{background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:14px}
+.flow i{color:var(--muted);font-style:normal}.depth{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.depth .card .t{font-weight:650}.depth .card .m{color:var(--muted);font-size:13px}
+.choice{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.choice button{background:#fff;color:var(--ink);border:2px solid #b8c4d2;font-weight:600;padding:10px 16px}
+.choice button.on{border-color:var(--accent);background:#eaf1fb}.reveal{display:none}.reveal.on{display:block}
+.verdict{border-left:5px solid var(--accent);background:#fff;border-radius:6px;padding:10px 16px;margin:12px 0;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.verdict.bad{border-left-color:var(--red)}.verdict.good{border-left-color:var(--green)}.verdict.warn{border-left-color:#c98a00}
+</style></head><body><header><span class=brand>Shaurabh Kumar Singh, PMP</span><nav><a href="../index.html">Home</a><a href="../deliveryiq.html">DeliveryIQ</a><a href="../decide.html">Make the call</a><a href="../evaluation.html">AI evaluation</a><a href="../incident.html">Incident</a><a href="../case-studies.html">Case studies</a><a href="../tools.html" class=on>Toolkit</a><a href="../project.html">Project management</a><a href="../evidence.html">Evidence</a></nav></header><main><p class=note><a href='../tools.html'>Toolkit</a> / Risk register &middot; What could go wrong?</p><div class=banner>Recorded output from an invented sample project. Produced by running the code in this repository, not typed in.</div><div class=panel><h1>RAID log (draft): Predictive maintenance pilot (sample brief)</h1>
+<p>Drafted from the project brief by pattern matching. Review each line with the team; owners and dates are for the project manager to assign.</p>
+<p><strong>Risks found:</strong> 11 (2 high, 8 medium, 1 low)</p>
+<h2>Risks</h2>
+<p>Score = probability x impact, each on a 1 to 5 scale.</p>
+<table><thead><tr><th>Ref</th><th>Category</th><th>Risk</th><th>P</th><th>I</th><th>Score</th><th>Level</th><th>Response</th><th>Owner</th></tr></thead><tbody>
+<tr><td>R1</td><td>Compliance</td><td>Regulatory, validation or privacy requirements add work or approvals that are not in the plan.</td><td>3</td><td>5</td><td>15</td><td>High</td><td>Avoid</td><td>[assign]</td></tr>
+<tr><td>R2</td><td>Schedule</td><td>The date is fixed, so any slip has to be absorbed by cutting scope or quality.</td><td>3</td><td>5</td><td>15</td><td>High</td><td>Mitigate</td><td>[assign]</td></tr>
+<tr><td>R3</td><td>Adoption</td><td>The people who must use the result do not adopt it, so the benefit is not realised.</td><td>3</td><td>4</td><td>12</td><td>Medium</td><td>Mitigate</td><td>[assign]</td></tr>
+<tr><td>R4</td><td>Technical</td><td>Integration with another system surfaces late and takes longer than planned.</td><td>3</td><td>4</td><td>12</td><td>Medium</td><td>Mitigate</td><td>[assign]</td></tr>
+<tr><td>R5</td><td>Dependency</td><td>An external party delivers late or changes what it delivers, and dependent work stalls.</td><td>3</td><td>4</td><td>12</td><td>Medium</td><td>Mitigate</td><td>[assign]</td></tr>
+<tr><td>R6</td><td>Data</td><td>The data needed is incomplete, late or of poor quality.</td><td>3</td><td>4</td><td>12</td><td>Medium</td><td>Mitigate</td><td>[assign]</td></tr>
+<tr><td>R7</td><td>Resource</td><td>Critical knowledge or capacity sits with one person, and their absence stops the work.</td><td>3</td><td>4</td><td>12</td><td>Medium</td><td>Mitigate</td><td>[assign]</td></tr>
+<tr><td>R8</td><td>Technical</td><td>The team is building with technology it has not delivered before, so estimates are unreliable.</td><td>4</td><td>3</td><td>12</td><td>Medium</td><td>Mitigate</td><td>[assign]</td></tr>
+<tr><td>R9</td><td>Scope</td><td>Scope is not fully agreed, so it will grow during the project.</td><td>4</td><td>3</td><td>12</td><td>Medium</td><td>Mitigate</td><td>[assign]</td></tr>
+<tr><td>R10</td><td>Stakeholder</td><td>Decisions and sign-offs wait on several people and slow the schedule.</td><td>3</td><td>3</td><td>9</td><td>Medium</td><td>Mitigate</td><td>[assign]</td></tr>
+<tr><td>R11</td><td>Communication</td><td>Hand-offs across locations and time zones lose information and add waiting time.</td><td>3</td><td>2</td><td>6</td><td>Low</td><td>Mitigate</td><td>[assign]</td></tr>
+</tbody></table>
+<h3>Risk detail</h3>
+<p><strong>R1 Compliance (High, score 15)</strong></p>
+<ul>
+<li>From the brief: "Model output for medical devices needs validation evidence before release."</li>
+<li>Response: Bring the quality or compliance owner into planning, list the required evidence and approvals, and schedule them as milestones.</li>
+<li>Early warning sign: An approval step has no named approver or date.</li>
+</ul>
+<p><strong>R2 Schedule (High, score 15)</strong></p>
+<ul>
+<li>From the brief: "The pilot must go live by 2 February 2027 at two customer sites."</li>
+<li>Response: Rank scope as must, should and could before work starts, hold a schedule buffer, and agree in advance what is cut first.</li>
+<li>Early warning sign: A milestone is missed with no agreed recovery plan.</li>
+</ul>
+<p><strong>R3 Adoption (Medium, score 12)</strong></p>
+<ul>
+<li>From the brief: "Warn field service engineers before a device fails, so that visits are planned instead of reactive."</li>
+<li>Response: Involve end users in acceptance, pilot before full rollout, and plan training and support as project work.</li>
+<li>Early warning sign: Pilot users bypass the new process or tool.</li>
+</ul>
+<p><strong>R4 Technical (Medium, score 12)</strong></p>
+<ul>
+<li>From the brief: "Integrate alerts with the ticketing system so that an alert can open a service ticket."</li>
+<li>Response: Get test-environment access early, agree the interface in writing, and test the integration end to end in the first third of the plan.</li>
+<li>Early warning sign: Test-environment access is not available at the planned date.</li>
+</ul>
+<p><strong>R5 Dependency (Medium, score 12)</strong></p>
+<ul>
+<li>From the brief: "The ticketing integration depends on test-environment access provided by the ticketing vendor."</li>
+<li>Response: Name an owner for the relationship, agree dates in writing, and plan the dependent work so it can start against a stub or mock.</li>
+<li>Early warning sign: A requested date or access is not confirmed within one week.</li>
+</ul>
+<p><strong>R6 Data (Medium, score 12)</strong></p>
+<ul>
+<li>From the brief: "Train a failure-prediction model on three years of historical data from device logs and service records."</li>
+<li>Response: Assess the data in the first two weeks, agree how gaps are handled, and name who supplies it and by when.</li>
+<li>Early warning sign: The first data extract arrives late or fails basic checks.</li>
+</ul>
+<p><strong>R7 Resource (Medium, score 12)</strong></p>
+<ul>
+<li>From the brief: "Only one engineer knows the ticketing system, and that engineer is shared with the support team."</li>
+<li>Response: Pair a second person on the critical area, document the setup, and confirm availability with the line manager for the whole plan.</li>
+<li>Early warning sign: The person is pulled onto other work or takes unplanned leave.</li>
+</ul>
+<p><strong>R8 Technical (Medium, score 12)</strong></p>
+<ul>
+<li>From the brief: "This is the first time the team delivers a machine learning model to production."</li>
+<li>Response: Time-box an early spike on the riskiest part, set measurable acceptance thresholds, and re-estimate after the spike.</li>
+<li>Early warning sign: The spike overruns its time box or misses its threshold.</li>
+</ul>
+<p><strong>R9 Scope (Medium, score 12)</strong></p>
+<ul>
+<li>From the brief: "A dashboard for service managers is nice to have and may also be added if time allows."</li>
+<li>Response: Baseline the scope, write down what is out of scope, and route every change through a change request with schedule and cost impact.</li>
+<li>Early warning sign: New requests arrive without a change request.</li>
+</ul>
+<p><strong>R10 Stakeholder (Medium, score 9)</strong></p>
+<ul>
+<li>From the brief: "The work needs sign-off from field service, quality and the customer's IT team."</li>
+<li>Response: Name one decision-maker per decision, set a response time for sign-offs, and escalate through the sponsor when it is missed.</li>
+<li>Early warning sign: A decision is open for more than five working days.</li>
+</ul>
+<p><strong>R11 Communication (Low, score 6)</strong></p>
+<ul>
+<li>From the brief: "The team is distributed across Bangalore and two customer time zones."</li>
+<li>Response: Use written daily updates and a decision log, and protect a fixed overlap window for decisions.</li>
+<li>Early warning sign: The same question is asked twice, or a blocker waits overnight more than once a week.</li>
+</ul>
+<h2>Assumptions</h2>
+<ul>
+<li>We assume the service history export is complete and uses consistent device identifiers.</li>
+</ul>
+<h2>Issues</h2>
+<ul>
+<li>The vendor has not yet confirmed the access date.</li>
+</ul>
+<h2>Dependencies</h2>
+<ul>
+<li>The ticketing integration depends on test-environment access provided by the ticketing vendor.</li>
+</ul>
+<h2>Not covered in the brief</h2>
+<ul>
+<li>Sponsor or decision-maker: not mentioned. Confirm before baselining the plan.</li>
+<li>Budget: not mentioned. Confirm before baselining the plan.</li>
+<li>Out-of-scope statement: not mentioned. Confirm before baselining the plan.</li>
+</ul></div><footer>Shaurabh Kumar Singh &middot; <a href='mailto:shaurabh.0805@gmail.com'>shaurabh.0805@gmail.com</a> &middot; <a href='../source.html'>Source code</a><br>Tool and evaluation results on this site come from an invented sample project. Career figures are from my own work. Every result is labelled measured, simulated, target or not evaluated.</footer></main></body></html>

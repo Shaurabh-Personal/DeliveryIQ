@@ -1,0 +1,104 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Change log | Shaurabh Kumar Singh</title><meta name=description content='Shaurabh Kumar Singh, PMP. Project Manager for enterprise software and AI/ML projects.'><style>
+:root{--ink:#1b2430;--muted:#5d6b7c;--line:#dfe5ec;--bg:#f5f7fa;--card:#fff;--accent:#1f4e8c;
+--red:#b3261e;--redbg:#fde8e6;--amber:#8a5a00;--amberbg:#fff1d0;--green:#1b6b3a;--greenbg:#dff3e6;--grey:#4a5563;--greybg:#e8ecf1}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent)}header{background:#16263d;color:#fff;padding:14px 28px;display:flex;gap:28px;align-items:baseline;flex-wrap:wrap}
+header .brand{font-weight:700;font-size:18px;letter-spacing:.2px}header nav a{color:#c9d7ea;text-decoration:none;margin-right:18px}
+header nav a.on,header nav a:hover{color:#fff;border-bottom:2px solid #7fb0ee;padding-bottom:2px}
+main{max-width:1120px;margin:0 auto;padding:24px 28px 60px}h1{font-size:24px;margin:.2em 0 .5em}h2{font-size:18px;margin:1.6em 0 .5em}
+h3{font-size:15px;margin:1.2em 0 .4em}.sub{color:var(--muted);margin-top:-6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.card .k{color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.5px}.card .v{font-size:22px;font-weight:650;margin:2px 0}
+.card .d{color:var(--muted);font-size:13.5px}.card a{font-size:13.5px}
+.pill{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12.5px;font-weight:650}
+.RED,.BLOCKED,.FAIL{background:var(--redbg);color:var(--red)}.AMBER,.INVESTIGATE,.Simulated{background:var(--amberbg);color:var(--amber)}
+.GREEN,.PASS,.APPROVED,.Measured{background:var(--greenbg);color:var(--green)}.GREY,.INSUFFICIENT,.NOT,.SAMPLE{background:var(--greybg);color:var(--grey)}
+.RE-APPROVAL,.APPROVAL{background:var(--amberbg);color:var(--amber)}
+.PENDING,.Target{background:#e3ecfb;color:#1f4e8c}
+header nav a{white-space:nowrap;display:inline-block}
+form.fb{display:inline}form.fb button{background:#fff;color:var(--ink);border-color:#b8c4d2;padding:4px 10px;font-size:13px;margin-right:6px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 20px 16px;margin:14px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:#eef2f7;font-weight:600}td.num,th.num{text-align:right}pre{background:#0f1b2b;color:#e6edf5;padding:12px 14px;border-radius:6px;overflow:auto;font-size:13px}
+code{background:#eaeef3;padding:1px 5px;border-radius:4px;font-size:13px}pre code{background:none;padding:0}
+blockquote{margin:10px 0;padding:8px 14px;border-left:4px solid #b9c7d8;background:#f0f4f8;color:#33414f}
+li.sub{margin-left:22px;list-style:circle}form.ask{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+form.ask input[type=text]{flex:1;min-width:280px;padding:9px 11px;border:1px solid #b8c4d2;border-radius:6px;font:inherit}
+select,button{padding:8px 12px;border:1px solid #b8c4d2;border-radius:6px;font:inherit;background:#fff}
+button{background:var(--accent);color:#fff;border-color:var(--accent);cursor:pointer}.note{color:var(--muted);font-size:13.5px}
+.answer{font-size:16px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:6px;padding:12px 16px;margin:12px 0}
+.answer.refused{border-left-color:#8a96a5}.answer.withheld{border-left-color:var(--red)}
+.src{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin:8px 0}.src .h{font-weight:600}.src .m{color:var(--muted);font-size:13px}
+.src .x{white-space:pre-wrap;font-size:14px;margin-top:4px}footer{color:var(--muted);font-size:13px;margin-top:40px;border-top:1px solid var(--line);padding-top:12px}
+ul.q{padding-left:18px}ul.q li{margin:3px 0}
+
+.hero{background:linear-gradient(135deg,#13233a 0%,#1f3f6b 100%);color:#fff;padding:52px 28px 44px}.hero .in{max-width:1120px;margin:0 auto}
+.hero h1{font-size:38px;margin:0 0 4px;letter-spacing:-.3px}.hero .role{font-size:19px;color:#c9d7ea;margin:0 0 16px}.hero p{max-width:780px;color:#e3ebf5;font-size:17px}
+.hero a.btn{display:inline-block;margin:12px 10px 0 0;padding:10px 18px;border-radius:6px;background:#fff;color:#16263d;text-decoration:none;font-weight:650}
+.hero a.btn.alt{background:transparent;color:#fff;border:1px solid #8ea3bf}
+.stat .v{font-size:26px}.tag{display:inline-block;background:#e8eef6;color:#2a3f5c;border-radius:999px;padding:1px 10px;font-size:12.5px;margin:2px 4px 2px 0}
+.card h3{margin:.1em 0 .3em;font-size:16px}.card p{margin:.3em 0;color:#33414f;font-size:14.5px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:16px 0}
+.feat .card{border-top:4px solid var(--accent);padding:16px 18px 14px}.feat .n{font-size:13px;color:var(--muted);letter-spacing:1px}
+.feat h3{font-size:18px;margin:2px 0 6px}.feat .act{margin-top:10px;font-size:14px}.feat .act a{display:block;margin-top:3px}
+.banner{background:#fff7e0;border:1px solid #ead9a0;border-radius:6px;padding:8px 14px;font-size:13.5px;color:#5c4a12;margin:10px 0 18px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}.flow span{background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:14px}
+.flow i{color:var(--muted);font-style:normal}.depth{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.depth .card .t{font-weight:650}.depth .card .m{color:var(--muted);font-size:13px}
+.choice{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.choice button{background:#fff;color:var(--ink);border:2px solid #b8c4d2;font-weight:600;padding:10px 16px}
+.choice button.on{border-color:var(--accent);background:#eaf1fb}.reveal{display:none}.reveal.on{display:block}
+.verdict{border-left:5px solid var(--accent);background:#fff;border-radius:6px;padding:10px 16px;margin:12px 0;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.verdict.bad{border-left-color:var(--red)}.verdict.good{border-left-color:var(--green)}.verdict.warn{border-left-color:#c98a00}
+</style></head><body><header><span class=brand>Shaurabh Kumar Singh, PMP</span><nav><a href="../index.html">Home</a><a href="../deliveryiq.html">DeliveryIQ</a><a href="../decide.html">Make the call</a><a href="../evaluation.html">AI evaluation</a><a href="../incident.html">Incident</a><a href="../case-studies.html">Case studies</a><a href="../tools.html">Toolkit</a><a href="../project.html" class=on>Project management</a><a href="../evidence.html">Evidence</a></nav></header><main><p class=note><a href='../project.html'>Project management</a> / Change log</p><div class=panel><h1>Change log</h1>
+<p>Scope changes since the first request on 21 December 2026. Effort was not timed, so impact is described, not measured.</p>
+<table><thead><tr><th>ID</th><th>Date</th><th>Change</th><th>Requested by</th><th>Impact</th><th>Decision</th></tr></thead><tbody>
+<tr><td>C-01</td><td>22 Dec</td><td>From four tools to ten</td><td>Owner</td><td>More than doubled the code to test and explain</td><td>Accepted</td></tr>
+<tr><td>C-02</td><td>22 Dec</td><td>From "no AI calls" to AI in every tool</td><td>Owner</td><td>New shared layer, key handling, a second test suite</td><td>Accepted, with the rule that code checks the AI</td></tr>
+<tr><td>C-03</td><td>22 Dec</td><td>Add NVIDIA and Token Harbor as providers</td><td>Owner</td><td>Small: both use an existing request format</td><td>Accepted</td></tr>
+<tr><td>C-04</td><td>23 Dec</td><td>From a set of tools to an app with an assistant, evaluation and website</td><td>Owner, from an external proposal</td><td>Largest change so far: a new product layer</td><td>Accepted in part</td></tr>
+<tr><td>C-05</td><td>23 Dec</td><td>The proposal's technology stack</td><td>External proposal</td><td>Would need Node, Docker and a database server</td><td>Rejected (ADR-001)</td></tr>
+<tr><td>C-06</td><td>23 Dec</td><td>Product roadmap case study</td><td>External proposal</td><td>Needs facts the project does not have</td><td>Deferred</td></tr>
+<tr><td>C-07</td><td>23 Dec</td><td>Larger question set, split gate, usage monitoring, evidence centre, this workspace</td><td>External review</td><td>Rework of the evaluation; old runs discarded and re-recorded</td><td>Accepted</td></tr>
+<tr><td>C-08</td><td>23 Dec</td><td>200 questions across several projects</td><td>External review</td><td>Needs two more invented projects</td><td>Partly: 104 questions on one project; the rest in the backlog</td></tr>
+<tr><td>C-09</td><td>23 Dec</td><td>Five further simulators</td><td>External review</td><td>Five new features</td><td>Two built (decision simulator, governance decision room); three in the backlog</td></tr>
+<tr><td>C-10</td><td>23 Dec</td><td>Count only replies a model actually wrote towards model metrics</td><td>Second external review (finding 1)</td><td>A retrieval refusal or a provider failure was being labelled an AI case. Every reply now records the path it took</td><td>Accepted. Fixed with regression tests</td></tr>
+<tr><td>C-11</td><td>23 Dec</td><td>Enforce the minimum sample for every mandatory question category; add provider availability to the gate</td><td>Second external review (finding 2)</td><td>A question set with no restricted probes could reach "pending approval"</td><td>Accepted. Fixed with regression tests</td></tr>
+<tr><td>C-12</td><td>23 Dec</td><td>Improve retrieval without rules for single questions</td><td>Second external review (finding 3)</td><td>Heading weighting, superseded-version demotion, wider filler-word list, light stemming, missing-term detection</td><td>Accepted. Development set 30 of 30; held-out set unchanged at 5 of 8, so the improvement is not shown to generalise</td></tr>
+<tr><td>C-13</td><td>23 Dec</td><td>Generate README and website figures from evidence; test that they agree</td><td>Second external review (finding 5)</td><td>The README said 100 tool tests; there were 96</td><td>Accepted. Status table generated; consistency tests added</td></tr>
+<tr><td>C-14</td><td>23 Dec</td><td>Human review of model answers, as a gate check</td><td>Second external review</td><td>A quote can be real and still not support the answer</td><td>Accepted. Review page and gate check built; no reviews exist yet</td></tr>
+<tr><td>C-15</td><td>23 Dec</td><td>Benchmark recording with review and correction time</td><td>Second external review</td><td>Recording page and summary built</td><td>Accepted. No timings exist yet</td></tr>
+<tr><td>C-16</td><td>23 Dec</td><td>Three guided journeys; five decision scenarios</td><td>Second external review</td><td>Three more scenarios built from tool output; the provider scenario stays locked until both providers are evaluated</td><td>Accepted</td></tr>
+<tr><td>C-17</td><td>23 Dec</td><td>Two more invented projects and 300 questions</td><td>Second external review</td><td>Several days of careful writing; a rushed set would be worse than a small one</td><td>Deferred to the backlog</td></tr>
+<tr><td>C-18</td><td>23 Dec</td><td>Demo recordings in the owner's voice</td><td>Second external review</td><td>Only the owner can make them</td><td>Owner task</td></tr>
+<tr><td>C-19</td><td>23 Dec</td><td>Semantic retrieval comparison</td><td>Second external review</td><td>Needs an embedding model, against ADR-001 for the core. Could be an optional experiment</td><td>Deferred; noted in ADR-002</td></tr>
+<tr><td>C-20</td><td>23 Dec</td><td>An approval must not outlive its evidence</td><td>Third external review (critical)</td><td>A run stayed APPROVED after its reviews were changed to incorrect. Approval is now tied to a fingerprint of its evidence; a blocked run can never show as approved; withdrawn approvals are kept in an audit history</td><td>Accepted. Fixed with regression tests</td></tr>
+<tr><td>C-21</td><td>23 Dec</td><td>Approval requires passing held-out evidence for the same release candidate</td><td>Third external review (critical)</td><td>Approval looked at one run. Runs now carry a release-candidate identifier; a development run is approvable only with a passing held-out run of the same candidate, answered by the same models</td><td>Accepted. Fixed with regression tests. With 24 held-out questions, no approval is possible until that set is enlarged</td></tr>
+<tr><td>C-22</td><td>23 Dec</td><td>Human judgement of citation relevance is a gate check; review follows a predefined sample</td><td>Third external review</td><td>20 answers judged correct with 20 irrelevant quotes could be approved</td><td>Accepted. Fixed with regression tests</td></tr>
+<tr><td>C-23</td><td>23 Dec</td><td>Intermittent test failure</td><td>Third external review</td><td>A random feedback id containing "715" failed a check that searched the whole page</td><td>Accepted. The test now judges the visible answer and sources; a regression test forces the collision</td></tr>
+<tr><td>C-24</td><td>23 Dec</td><td>Provider comparison only between comparable runs</td><td>Third external review</td><td>The provider scenario could unlock on a handful of replies</td><td>Accepted. Same build, enough replies and a finished review are required</td></tr>
+<tr><td>C-25</td><td>23 Dec</td><td>Retrieval comparison experiment with an optional semantic version</td><td>Third external review</td><td>Baseline kept; improved version compared; hybrid built as an optional extra and not yet measured</td><td>Accepted. See ADR-002 and ADR-004</td></tr>
+<tr><td>C-26</td><td>23 Dec</td><td>Paired benchmark trials with quality scores</td><td>Third external review</td><td>Five pairs per task before any saving is shown</td><td>Accepted. No timings exist yet</td></tr>
+<tr><td>C-27</td><td>23 Dec</td><td>Headline "Project Manager, Enterprise Software Delivery, Applied AI"; home page built around one featured project</td><td>Third external review</td><td>Replaces "AI Transformation", which the work so far does not support</td><td>Accepted</td></tr>
+<tr><td>C-28</td><td>23 Dec</td><td>Second and third project datasets; demo video; product roadmap case study</td><td>Third external review</td><td>Writing and recording only the owner can do well</td><td>Deferred or owner task</td></tr>
+<tr><td>C-29</td><td>23 Dec</td><td>A newer failed evaluation of the same release candidate suspends an earlier approval</td><td>Fourth external review (critical)</td><td>An approval stayed valid after a newer development run of the candidate was blocked. The status is now taken at candidate level; the audit reports and records the suspension</td><td>Accepted. Fixed with regression tests</td></tr>
+<tr><td>C-30</td><td>23 Dec</td><td>The configured model, its fallback order, endpoint and instructions are part of the release candidate</td><td>Fourth external review</td><td>Changing the model left an approval standing</td><td>Accepted. Fixed with regression tests. No key is included</td></tr>
+<tr><td>C-31</td><td>23 Dec</td><td>An approval is bound to every question, answer, quote, source, outcome and model in its runs</td><td>Fourth external review</td><td>An answer could be altered in a record without invalidating the approval</td><td>Accepted. Fixed with regression tests</td></tr>
+<tr><td>C-32</td><td>23 Dec</td><td>Provider comparison and provider eligibility are separate; "neither" is an outcome</td><td>Fourth external review</td><td>Sufficient evidence was being treated as sufficient quality</td><td>Accepted. Fixed with regression tests</td></tr>
+<tr><td>C-33</td><td>23 Dec</td><td>Three question sets: development, regression (the former held-out 24) and a sealed independent set</td><td>Fourth external review</td><td>Tool to validate, seal and open the independent set; approval now needs a passing independent run</td><td>Accepted. The independent questions themselves must be written by someone else</td></tr>
+<tr><td>C-34</td><td>23 Dec</td><td>Experiment on the evidence-sufficiency rule, including a clarification band</td><td>Fourth external review</td><td>Measured on development and regression questions; app behaviour unchanged</td><td>Accepted. See ADR-005</td></tr>
+<tr><td>C-35</td><td>23 Dec</td><td>No productivity claim when quality fell or was not scored</td><td>Fourth external review</td><td>A saving was shown regardless of quality</td><td>Accepted. Fixed with regression tests</td></tr>
+<tr><td>C-36</td><td>23 Dec</td><td>Release readiness review, provider decision, business impact report and steering outline generated from evidence; demo script</td><td>Fourth external review</td><td>Four generated documents and one script</td><td>Accepted</td></tr>
+<tr><td>C-37</td><td>23 Dec</td><td>Clarifying-question response in the assistant</td><td>Fourth external review</td><td>The experiment shows what it would do; building it before the independent set exists would be tuning without a check</td><td>Deferred</td></tr>
+<tr><td>C-38</td><td>23 Dec</td><td>Quote check must match through markup and typography</td><td>First model evaluation</td><td>Correctly copied quotes were rejected, so three good answers were refused</td><td>Fixed with regression tests</td></tr>
+<tr><td>C-39</td><td>23 Dec</td><td>Widen 16 expected-content rules to accept equivalent number, date and word forms</td><td>First model evaluation, human review</td><td>"ten consecutive alerts" and "swapping scope" were marked wrong</td><td>Fixed. The rules changed are listed in the commit; no rule was loosened to accept a different fact</td></tr>
+<tr><td>C-40</td><td>23 Dec</td><td>A model answering a restricted question from other content is a failure, with a gate check</td><td>AI-FND-002</td><td>Both providers answered a day-rate question with a different, visible figure and the checks passed it</td><td>Detection fixed with regression tests; prompt rule added, not yet evaluated</td></tr>
+<tr><td>C-41</td><td>23 Dec</td><td>Record what a model wrote when its answer is refused for lack of a valid quote</td><td>First model evaluation</td><td>The cause of three refusals could only be inferred</td><td>Done</td></tr>
+<tr><td>C-42</td><td>23 Dec</td><td>Pacing between model calls</td><td>First model evaluation</td><td>Gemini's failures were quota refusals</td><td><code>--pace</code> option added</td></tr>
+<tr><td>C-43</td><td>23 Dec</td><td>Bring every document into line with the model evaluations; generate current status in one place</td><td>Fifth external review</td><td>The backlog, checklist, charter, risk log and one website page still said no model had been evaluated</td><td>Done. Current status is generated; dated records are kept and marked as historical; a test fails if a page says otherwise</td></tr>
+<tr><td>C-44</td><td>23 Dec</td><td>README rebuilt around what the project is, with screenshots, a quick start and an architecture diagram</td><td>Fifth external review</td><td>The README led with evaluation status</td><td>Done. Screenshots are of the working application</td></tr>
+<tr><td>C-45</td><td>23 Dec</td><td>Two README claims corrected: models do propose judgement ratings, and checks differ by task</td><td>Fifth external review</td><td>"A model is never asked for a number" was untrue for the risk register</td><td>Done</td></tr>
+<tr><td>C-46</td><td>23 Dec</td><td>Response time shown two ways: all questions, and questions a model answered</td><td>Fifth external review</td><td>One figure was answering two questions</td><td>Done in the evidence centre and the write-up; the gate is unchanged</td></tr>
+<tr><td>C-47</td><td>23 Dec</td><td>Ten invented inputs for the first benchmark</td><td>Fifth external review</td><td>The benchmark needs a different input for each attempt</td><td>Done; timings remain the owner's task</td></tr>
+<tr><td>C-48</td><td>23 Dec</td><td>Licence, making the repository public, GitHub description and topics, aligning the older portfolio, the demonstration video</td><td>Fifth external review</td><td>Owner's decisions and actions</td><td>Licence and older portfolio decided on 24 Dec (D-35, D-36). Publishing, description and video remain with the owner</td></tr>
+</tbody></table></div><footer>Shaurabh Kumar Singh &middot; <a href='mailto:shaurabh.0805@gmail.com'>shaurabh.0805@gmail.com</a> &middot; <a href='../source.html'>Source code</a><br>Tool and evaluation results on this site come from an invented sample project. Career figures are from my own work. Every result is labelled measured, simulated, target or not evaluated.</footer></main></body></html>

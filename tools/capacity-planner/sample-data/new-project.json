@@ -1,0 +1,10 @@
+{
+  "project": "Second customer rollout",
+  "start": "2027-01-25",
+  "weeks": 4,
+  "needs": [
+    {"team": "Development", "days_per_week": 6},
+    {"team": "AI", "days_per_week": 3},
+    {"team": "QA", "days_per_week": 3}
+  ]
+}

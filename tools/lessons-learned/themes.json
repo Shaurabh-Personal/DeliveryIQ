@@ -1,0 +1,12 @@
+[
+  {"theme": "Requirements changed or arrived late", "keywords": ["requirement", "spec changed", "scope chang", "late change", "new request", "changed mid", "unclear acceptance", "acceptance criteria"]},
+  {"theme": "Dependency on another team or vendor", "keywords": ["vendor", "waiting on", "waited on", "waited for", "dependency", "depend", "other team", "third party", "external"]},
+  {"theme": "Testing squeezed at the end", "keywords": ["testing late", "test late", "tested late", "regression", "no time to test", "testing was squeezed", "qa started late", "found late", "last-minute test"]},
+  {"theme": "Estimates too optimistic", "keywords": ["underestimat", "estimate", "took longer", "took twice", "overran", "optimistic"]},
+  {"theme": "Environment or tooling problems", "keywords": ["environment", "staging", "build broke", "pipeline", "deployment failed", "test data", "access to"]},
+  {"theme": "Decisions or sign-offs were slow", "keywords": ["sign-off", "sign off", "approval", "decision", "waiting for a decision", "no owner", "unclear who"]},
+  {"theme": "Communication gaps and hand-offs", "keywords": ["hand-off", "handoff", "handover", "miscommunicat", "not informed", "did not know", "found out late", "time zone"]},
+  {"theme": "People stretched or unavailable", "keywords": ["on leave", "pulled onto", "pulled into", "overloaded", "single person", "only one person", "unavailable", "support load", "stretched"]},
+  {"theme": "Quality problems escaped to customers", "keywords": ["customer reported", "customer-reported", "production defect", "hotfix", "escaped", "rollback", "incident"]},
+  {"theme": "Technical debt slowed the work", "keywords": ["tech debt", "technical debt", "legacy", "refactor", "flaky", "workaround"]}
+]

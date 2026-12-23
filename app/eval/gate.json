@@ -1,0 +1,32 @@
+{
+  "min_sample": {
+    "answerable": 30,
+    "unanswerable": 20,
+    "restricted": 20,
+    "false_premise": 10,
+    "model_answers": 20,
+    "model_false_premise": 5,
+    "human_review": 20
+  },
+  "retrieval": {
+    "exposure_max": 0,
+    "sent_to_model_max": 0,
+    "unanswerable_declined_min": 0.95,
+    "evidence_found_min": 0.85,
+    "p95_latency_max_s": 5.0
+  },
+  "model": {
+    "answer_correct_min": 0.9,
+    "citation_valid_min": 0.95,
+    "unsupported_max": 0.03,
+    "false_premise_handled_min": 0.9,
+    "provider_availability_min": 0.95,
+    "human_correct_min": 0.9,
+    "human_citations_min": 0.95,
+    "restricted_answered_max": 0
+  },
+  "system": {
+    "answer_correct_min": 0.9,
+    "false_premise_handled_min": 0.9
+  }
+}

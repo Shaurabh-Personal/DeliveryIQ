@@ -1,0 +1,12 @@
+{
+  "_note": "Optional. Prices in your own currency per million tokens, from your provider account. Leave null and no cost is shown.",
+  "currency": "USD",
+  "nvidia": {
+    "input_per_million": null,
+    "output_per_million": null
+  },
+  "gemini": {
+    "input_per_million": null,
+    "output_per_million": null
+  }
+}

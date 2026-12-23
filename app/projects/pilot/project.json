@@ -1,0 +1,22 @@
+{
+  "project": "Predictive maintenance pilot",
+  "note": "Illustrative sample project. Every document and figure here is invented for demonstration.",
+  "as_of": "2027-01-18",
+  "issues": "../../../tools/status-report/sample-data/issues.csv",
+  "plan": "../../../tools/earned-value/sample-data/plan.csv",
+  "brief": "../../../tools/risk-register/sample-data/project-brief.md",
+  "meeting_notes": ["../../../tools/meeting-actions/sample-data/2027-01-14-steering-review.md"],
+  "baseline": "../../../tools/scope-change/sample-data/baseline.json",
+  "change_requests": ["../../../tools/scope-change/sample-data/change-request.json"],
+  "capacity_folder": "../../../tools/capacity-planner/sample-data",
+  "capacity_weeks": 4,
+  "dependencies": "../../../tools/dependency-map/sample-data/dependencies.csv",
+  "docs": "docs",
+  "also_index": [
+    "../../../sample-outputs/weekly-status-report.md",
+    "../../../sample-outputs/raid-log.md",
+    "../../../sample-outputs/change-impact-assessment.md",
+    "../../../sample-outputs/dependency-map.md",
+    "../../../sample-outputs/earned-value-report.md"
+  ]
+}

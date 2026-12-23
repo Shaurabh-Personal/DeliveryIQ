@@ -1,0 +1,38 @@
+{
+  "overall": {
+    "likely": 1.24,
+    "cautious": 1.58
+  },
+  "types": {
+    "AI model": {
+      "likely": 1.24,
+      "cautious": 1.58,
+      "based_on": "overall",
+      "sample": 3
+    },
+    "Feature": {
+      "likely": 1.09,
+      "cautious": 1.25,
+      "based_on": "Feature",
+      "sample": 6
+    },
+    "Infrastructure": {
+      "likely": 1.24,
+      "cautious": 1.58,
+      "based_on": "overall",
+      "sample": 2
+    },
+    "Integration": {
+      "likely": 1.55,
+      "cautious": 1.62,
+      "based_on": "Integration",
+      "sample": 6
+    },
+    "Testing": {
+      "likely": 1.2,
+      "cautious": 1.25,
+      "based_on": "Testing",
+      "sample": 5
+    }
+  }
+}

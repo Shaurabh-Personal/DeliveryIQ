@@ -1,0 +1,17 @@
+Issue key,Summary,Status,Priority,Assignee,Due Date,Workstream,Flagged
+SCAN-101,Pilot at first warehouse,In Progress,Medium,Dev A,2027-04-27,Mobile app,
+SCAN-102,Label printing,To Do,Highest,Dev B,2027-04-30,Back office,
+SCAN-103,Site survey for Wi-Fi,To Do,Medium,Designer A,2027-04-24,Field rollout,
+SCAN-104,Support handover,Blocked,Medium,Analyst A,2027-04-16,Mobile app,Impediment
+SCAN-105,Device enrolment,To Do,Medium,Dev B,2027-04-20,Back office,
+SCAN-106,Returns workflow,To Do,Highest,QA A,2027-04-30,Field rollout,
+SCAN-107,Role permissions,Done,Medium,Designer A,2027-04-05,Mobile app,
+SCAN-108,Offline queue for scans,To Do,Medium,,2027-04-22,Back office,
+SCAN-109,Second warehouse rollout,Done,Highest,,2027-04-04,Field rollout,
+SCAN-110,Battery usage tests,To Do,Medium,QA A,2027-04-19,Mobile app,
+SCAN-111,Stock count workflow,To Do,Medium,QA B,2027-04-26,Back office,
+SCAN-112,Sync conflicts handling,In Progress,Medium,Analyst A,2027-03-31,Field rollout,
+SCAN-113,Supervisor dashboard,Blocked,High,QA B,2027-04-07,Mobile app,Impediment
+SCAN-114,Training material,To Do,High,QA A,2027-04-15,Back office,
+SCAN-115,Daily exception report,To Do,Low,Dev C,2027-05-03,Field rollout,
+SCAN-116,Barcode scan screen,To Do,High,,2027-04-22,Mobile app,

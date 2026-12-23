@@ -1,0 +1,13 @@
+{
+  "project": "Predictive maintenance pilot",
+  "as_of": "2027-01-18",
+  "issues": "../../status-report/sample-data/issues.csv",
+  "plan": "../../earned-value/sample-data/plan.csv",
+  "brief": "../../risk-register/sample-data/project-brief.md",
+  "meeting_notes": ["../../meeting-actions/sample-data/2027-01-14-steering-review.md"],
+  "baseline": "../../scope-change/sample-data/baseline.json",
+  "change_requests": ["../../scope-change/sample-data/change-request.json"],
+  "capacity_folder": "../../capacity-planner/sample-data",
+  "capacity_weeks": 4,
+  "dependencies": "../../dependency-map/sample-data/dependencies.csv"
+}

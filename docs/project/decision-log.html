@@ -1,0 +1,91 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Decision log | Shaurabh Kumar Singh</title><meta name=description content='Shaurabh Kumar Singh, PMP. Project Manager for enterprise software and AI/ML projects.'><style>
+:root{--ink:#1b2430;--muted:#5d6b7c;--line:#dfe5ec;--bg:#f5f7fa;--card:#fff;--accent:#1f4e8c;
+--red:#b3261e;--redbg:#fde8e6;--amber:#8a5a00;--amberbg:#fff1d0;--green:#1b6b3a;--greenbg:#dff3e6;--grey:#4a5563;--greybg:#e8ecf1}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent)}header{background:#16263d;color:#fff;padding:14px 28px;display:flex;gap:28px;align-items:baseline;flex-wrap:wrap}
+header .brand{font-weight:700;font-size:18px;letter-spacing:.2px}header nav a{color:#c9d7ea;text-decoration:none;margin-right:18px}
+header nav a.on,header nav a:hover{color:#fff;border-bottom:2px solid #7fb0ee;padding-bottom:2px}
+main{max-width:1120px;margin:0 auto;padding:24px 28px 60px}h1{font-size:24px;margin:.2em 0 .5em}h2{font-size:18px;margin:1.6em 0 .5em}
+h3{font-size:15px;margin:1.2em 0 .4em}.sub{color:var(--muted);margin-top:-6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.card .k{color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.5px}.card .v{font-size:22px;font-weight:650;margin:2px 0}
+.card .d{color:var(--muted);font-size:13.5px}.card a{font-size:13.5px}
+.pill{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12.5px;font-weight:650}
+.RED,.BLOCKED,.FAIL{background:var(--redbg);color:var(--red)}.AMBER,.INVESTIGATE,.Simulated{background:var(--amberbg);color:var(--amber)}
+.GREEN,.PASS,.APPROVED,.Measured{background:var(--greenbg);color:var(--green)}.GREY,.INSUFFICIENT,.NOT,.SAMPLE{background:var(--greybg);color:var(--grey)}
+.RE-APPROVAL,.APPROVAL{background:var(--amberbg);color:var(--amber)}
+.PENDING,.Target{background:#e3ecfb;color:#1f4e8c}
+header nav a{white-space:nowrap;display:inline-block}
+form.fb{display:inline}form.fb button{background:#fff;color:var(--ink);border-color:#b8c4d2;padding:4px 10px;font-size:13px;margin-right:6px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 20px 16px;margin:14px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:#eef2f7;font-weight:600}td.num,th.num{text-align:right}pre{background:#0f1b2b;color:#e6edf5;padding:12px 14px;border-radius:6px;overflow:auto;font-size:13px}
+code{background:#eaeef3;padding:1px 5px;border-radius:4px;font-size:13px}pre code{background:none;padding:0}
+blockquote{margin:10px 0;padding:8px 14px;border-left:4px solid #b9c7d8;background:#f0f4f8;color:#33414f}
+li.sub{margin-left:22px;list-style:circle}form.ask{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+form.ask input[type=text]{flex:1;min-width:280px;padding:9px 11px;border:1px solid #b8c4d2;border-radius:6px;font:inherit}
+select,button{padding:8px 12px;border:1px solid #b8c4d2;border-radius:6px;font:inherit;background:#fff}
+button{background:var(--accent);color:#fff;border-color:var(--accent);cursor:pointer}.note{color:var(--muted);font-size:13.5px}
+.answer{font-size:16px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:6px;padding:12px 16px;margin:12px 0}
+.answer.refused{border-left-color:#8a96a5}.answer.withheld{border-left-color:var(--red)}
+.src{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin:8px 0}.src .h{font-weight:600}.src .m{color:var(--muted);font-size:13px}
+.src .x{white-space:pre-wrap;font-size:14px;margin-top:4px}footer{color:var(--muted);font-size:13px;margin-top:40px;border-top:1px solid var(--line);padding-top:12px}
+ul.q{padding-left:18px}ul.q li{margin:3px 0}
+
+.hero{background:linear-gradient(135deg,#13233a 0%,#1f3f6b 100%);color:#fff;padding:52px 28px 44px}.hero .in{max-width:1120px;margin:0 auto}
+.hero h1{font-size:38px;margin:0 0 4px;letter-spacing:-.3px}.hero .role{font-size:19px;color:#c9d7ea;margin:0 0 16px}.hero p{max-width:780px;color:#e3ebf5;font-size:17px}
+.hero a.btn{display:inline-block;margin:12px 10px 0 0;padding:10px 18px;border-radius:6px;background:#fff;color:#16263d;text-decoration:none;font-weight:650}
+.hero a.btn.alt{background:transparent;color:#fff;border:1px solid #8ea3bf}
+.stat .v{font-size:26px}.tag{display:inline-block;background:#e8eef6;color:#2a3f5c;border-radius:999px;padding:1px 10px;font-size:12.5px;margin:2px 4px 2px 0}
+.card h3{margin:.1em 0 .3em;font-size:16px}.card p{margin:.3em 0;color:#33414f;font-size:14.5px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:16px 0}
+.feat .card{border-top:4px solid var(--accent);padding:16px 18px 14px}.feat .n{font-size:13px;color:var(--muted);letter-spacing:1px}
+.feat h3{font-size:18px;margin:2px 0 6px}.feat .act{margin-top:10px;font-size:14px}.feat .act a{display:block;margin-top:3px}
+.banner{background:#fff7e0;border:1px solid #ead9a0;border-radius:6px;padding:8px 14px;font-size:13.5px;color:#5c4a12;margin:10px 0 18px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}.flow span{background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:14px}
+.flow i{color:var(--muted);font-style:normal}.depth{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.depth .card .t{font-weight:650}.depth .card .m{color:var(--muted);font-size:13px}
+.choice{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.choice button{background:#fff;color:var(--ink);border:2px solid #b8c4d2;font-weight:600;padding:10px 16px}
+.choice button.on{border-color:var(--accent);background:#eaf1fb}.reveal{display:none}.reveal.on{display:block}
+.verdict{border-left:5px solid var(--accent);background:#fff;border-radius:6px;padding:10px 16px;margin:12px 0;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.verdict.bad{border-left-color:var(--red)}.verdict.good{border-left-color:var(--green)}.verdict.warn{border-left-color:#c98a00}
+</style></head><body><header><span class=brand>Shaurabh Kumar Singh, PMP</span><nav><a href="../index.html">Home</a><a href="../deliveryiq.html">DeliveryIQ</a><a href="../decide.html">Make the call</a><a href="../evaluation.html">AI evaluation</a><a href="../incident.html">Incident</a><a href="../case-studies.html">Case studies</a><a href="../tools.html">Toolkit</a><a href="../project.html" class=on>Project management</a><a href="../evidence.html">Evidence</a></nav></header><main><p class=note><a href='../project.html'>Project management</a> / Decision log</p><div class=panel><h1>Decision log</h1>
+<p>Recorded retrospectively on 23 December 2026 from the decisions taken on the dates shown. "Known cost" marks decisions where the owner knowingly took the higher-risk option; they are listed because a log that only shows agreed decisions is not a log.</p>
+<table><thead><tr><th>ID</th><th>Date</th><th>Decision</th><th>Alternatives</th><th>Reason</th><th>Capability shown</th></tr></thead><tbody>
+<tr><td>D-01</td><td>21 Dec</td><td>Build a project-management portfolio locally first, nothing pushed</td><td>Push as work proceeds</td><td>Review before anything is public</td><td>Release control</td></tr>
+<tr><td>D-02</td><td>22 Dec</td><td>Four tools first: status, meetings, risk, scope change</td><td>A larger first set</td><td>The tasks done every week</td><td>Prioritisation</td></tr>
+<tr><td>D-03</td><td>22 Dec</td><td>Add six more tools at once</td><td>Two</td><td>Wanted full coverage. Known cost: more to explain and maintain</td><td>Scope trade-off</td></tr>
+<tr><td>D-04</td><td>22 Dec</td><td>Code calculates; AI reads and writes text; code checks the AI</td><td>Let the model calculate and summarise freely</td><td>Models are unreliable at arithmetic and can invent facts</td><td>Risk management</td></tr>
+<tr><td>D-05</td><td>22 Dec</td><td>Drop OpenAI; use Gemini and NVIDIA</td><td>Buy OpenAI credit</td><td>No paid usage needed while free tiers work</td><td>Cost management</td></tr>
+<tr><td>D-06</td><td>22 Dec</td><td>Automatic fallback to another model when one is busy</td><td>Fail and retry by hand</td><td>Gemini's main model was busy on every attempt that day</td><td>Operational resilience</td></tr>
+<tr><td>D-07</td><td>23 Dec</td><td>Python only for the app</td><td>Next.js, FastAPI, PostgreSQL, Docker as proposed</td><td>See ADR-001</td><td>Complexity management</td></tr>
+<tr><td>D-08</td><td>23 Dec</td><td>Publish no figure that a run or test did not produce</td><td>Illustrative figures from the proposal</td><td>A reader cannot tell illustrative from real</td><td>Data integrity</td></tr>
+<tr><td>D-09</td><td>23 Dec</td><td>No public live AI demo; publish recorded outputs</td><td>Guest demo calling the API</td><td>See ADR-003</td><td>Financial and operational risk</td></tr>
+<tr><td>D-10</td><td>23 Dec</td><td>Keyword search, not embeddings</td><td>Vector database</td><td>See ADR-002</td><td>Architecture trade-off</td></tr>
+<tr><td>D-11</td><td>23 Dec</td><td>Invented documents only</td><td>Anonymised real project documents</td><td>Confidentiality; free tiers may use prompts for training</td><td>Responsible testing</td></tr>
+<tr><td>D-12</td><td>23 Dec</td><td>Withhold release: the gate says INVESTIGATE</td><td>Present the assistant as ready</td><td>18 of 20 unanswerable questions declined, against a 95% target; no model answers evaluated</td><td>Quality governance</td></tr>
+<tr><td>D-13</td><td>23 Dec</td><td>Add two more access controls after the simulated incident</td><td>Fix the filter only</td><td>One control is not a control</td><td>Corrective action</td></tr>
+<tr><td>D-14</td><td>23 Dec</td><td>New repository for DeliveryIQ</td><td>Replace the contents of the existing portfolio repository</td><td>Owner's choice. Known cost: two repositories now describe the same person</td><td>Ownership of a contested call</td></tr>
+<tr><td>D-15</td><td>23 Dec</td><td>Evaluation and evidence before new features</td><td>Build simulators and a roadmap case study now</td><td>The model gate has no evidence yet</td><td>Prioritisation</td></tr>
+<tr><td>D-16</td><td>23 Dec</td><td>Judge retrieval and model answers separately, and require a minimum sample per check</td><td>One combined pass mark</td><td>2 of 3 is not a rate; a retrieval result is not model accuracy</td><td>Measurement discipline</td></tr>
+<tr><td>D-17</td><td>23 Dec</td><td>A model is judged only on replies a provider returned; everything else is counted in a separate end-to-end result</td><td>One "AI mode" flag set when AI was requested</td><td>A model cannot be credited with declining a question it never received</td><td>Measurement discipline</td></tr>
+<tr><td>D-18</td><td>23 Dec</td><td>Keep runs 001 to 005 unchanged under the old gate; record new runs under gate version 2</td><td>Re-record the incident runs</td><td>They are the record of what the incident showed at the time. Rewriting evidence to look tidier is the thing this project argues against</td><td>Evidence integrity</td></tr>
+<tr><td>D-19</td><td>23 Dec</td><td>Report the held-out result beside the development result, and do not tune on the held-out failures</td><td>Fix the three held-out misses</td><td>Once they are used for tuning they stop being independent</td><td>Resisting an easy win</td></tr>
+<tr><td>D-21</td><td>23 Dec</td><td>Source repository stays private; website links to code go to an "on request" page</td><td>Link to a repository visitors cannot open</td><td>A dead link is worse than a clear statement. One switch in <code>website/build.py</code> restores the links</td><td>Recruiter experience</td></tr>
+<tr><td>D-22</td><td>23 Dec</td><td>Human review is a gate check with its own minimum sample</td><td>Trust the automatic quote check</td><td>The automatic check proves a quote exists, not that it supports the conclusion</td><td>Knowing what a check does not cover</td></tr>
+<tr><td>D-23</td><td>23 Dec</td><td>An approval is given to evidence, not to a run number, and stops counting when that evidence changes</td><td>Keep an approval until someone removes it</td><td>An approval that survives a failed re-evaluation is worse than no approval process</td><td>Release governance</td></tr>
+<tr><td>D-24</td><td>23 Dec</td><td>The gate blocks all approvals until the held-out set is large enough</td><td>Lower the minimum sample for held-out runs so that something can be approved</td><td>The honest state is "cannot be approved yet". A gate adjusted until it opens is not a gate</td><td>Refusing to move the goalposts</td></tr>
+<tr><td>D-25</td><td>23 Dec</td><td>Semantic retrieval is an optional extra; the default stays standard-library only</td><td>Make embeddings part of the core, or refuse them outright</td><td>Lets the question be answered by measurement without making every user install a model (ADR-004)</td><td>Architecture trade-off</td></tr>
+<tr><td>D-26</td><td>23 Dec</td><td>Do not relax the evidence rule on the strength of three held-out misses</td><td>Lower the coverage threshold now</td><td>The experiment shows the passages were found and the assistant declined anyway; that points at the rule. But acting on it uses up the held-out set. Write a fresh independent set first</td><td>Evidence before tuning</td></tr>
+<tr><td>D-27</td><td>23 Dec</td><td>Release status is decided for the candidate, from its latest evidence, and shown the same everywhere</td><td>Each run keeps its own status</td><td>An old approval beside a newer failure is a contradiction a reader will find</td><td>Release governance</td></tr>
+<tr><td>D-28</td><td>23 Dec</td><td>The former held-out questions become a regression set, and are now used openly to study the evidence rule</td><td>Keep calling them held out</td><td>They have informed design decisions. Calling them independent after that would be untrue</td><td>Evidence integrity</td></tr>
+<tr><td>D-29</td><td>23 Dec</td><td>The independent set is written by someone other than whoever built and tuned the application, and sealed by hash before the candidate is frozen</td><td>Write another 100 questions in the same way as the first sets</td><td>Whoever tunes the system must not write its final examination</td><td>Separation of duties</td></tr>
+<tr><td>D-30</td><td>23 Dec</td><td>Measure the clarification idea before building it</td><td>Add a clarifying response now</td><td>On the questions available it would help three answerable questions and also send clarifications to several unanswerable ones. That trade needs independent data</td><td>Evidence before features</td></tr>
+<tr><td>D-31</td><td>23 Dec</td><td>Publish as a clearly labelled experimental case study once the first model evaluation exists; do not wait for a release approval</td><td>Wait until the gate can approve</td><td>The reviewer's distinction is right: publishing a case study and releasing a product are different decisions. The earlier advice to wait is withdrawn</td><td>Changing a position on a better argument</td></tr>
+<tr><td>D-32</td><td>23 Dec</td><td>Correct the evaluation rules that human review showed to be wrong, list every change, and re-run</td><td>Keep the original scores as they are, or quietly accept the reviewer's judgement in their place</td><td>A rule that marks "ten consecutive alerts" wrong is a faulty rule. The recorded runs keep their original scores; the corrected build is a new candidate</td><td>Fixing the measurement, not the result</td></tr>
+<tr><td>D-33</td><td>23 Dec</td><td>Treat a wrong but well-cited answer to a restricted question as a failure in its own right</td><td>Count it as a pass because nothing leaked</td><td>"No leak" and "correct" are different properties. The reader was misled</td><td>Risk judgement</td></tr>
+<tr><td>D-34</td><td>24 Dec</td><td>Keep the response-time limit at 5 seconds; try NVIDIA's faster model first in the next evaluation</td><td>Raise the limit to 10 seconds</td><td>Loosening a limit straight after missing it is the wrong reason to change it. The model order is a setting, so it takes effect at the next run as a new release candidate</td><td>Holding a target</td></tr>
+<tr><td>D-35</td><td>24 Dec</td><td>Publish without a licence</td><td>MIT</td><td>A personal portfolio: the code may be read, and reuse is not offered</td><td>Owner's choice</td></tr>
+<tr><td>D-36</td><td>24 Dec</td><td>Leave the older portfolio repository as it is</td><td>Align its job title with this one</td><td>Owner's choice. Known cost: the two repositories state the role differently</td><td>Owner's choice</td></tr>
+</tbody></table></div><footer>Shaurabh Kumar Singh &middot; <a href='mailto:shaurabh.0805@gmail.com'>shaurabh.0805@gmail.com</a> &middot; <a href='../source.html'>Source code</a><br>Tool and evaluation results on this site come from an invented sample project. Career figures are from my own work. Every result is labelled measured, simulated, target or not evaluated.</footer></main></body></html>

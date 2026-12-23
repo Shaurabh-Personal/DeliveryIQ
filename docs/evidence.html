@@ -1,0 +1,153 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Evidence | Shaurabh Kumar Singh</title><meta name=description content='Shaurabh Kumar Singh, PMP. Project Manager for enterprise software and AI/ML projects.'><style>
+:root{--ink:#1b2430;--muted:#5d6b7c;--line:#dfe5ec;--bg:#f5f7fa;--card:#fff;--accent:#1f4e8c;
+--red:#b3261e;--redbg:#fde8e6;--amber:#8a5a00;--amberbg:#fff1d0;--green:#1b6b3a;--greenbg:#dff3e6;--grey:#4a5563;--greybg:#e8ecf1}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent)}header{background:#16263d;color:#fff;padding:14px 28px;display:flex;gap:28px;align-items:baseline;flex-wrap:wrap}
+header .brand{font-weight:700;font-size:18px;letter-spacing:.2px}header nav a{color:#c9d7ea;text-decoration:none;margin-right:18px}
+header nav a.on,header nav a:hover{color:#fff;border-bottom:2px solid #7fb0ee;padding-bottom:2px}
+main{max-width:1120px;margin:0 auto;padding:24px 28px 60px}h1{font-size:24px;margin:.2em 0 .5em}h2{font-size:18px;margin:1.6em 0 .5em}
+h3{font-size:15px;margin:1.2em 0 .4em}.sub{color:var(--muted);margin-top:-6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.card .k{color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.5px}.card .v{font-size:22px;font-weight:650;margin:2px 0}
+.card .d{color:var(--muted);font-size:13.5px}.card a{font-size:13.5px}
+.pill{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12.5px;font-weight:650}
+.RED,.BLOCKED,.FAIL{background:var(--redbg);color:var(--red)}.AMBER,.INVESTIGATE,.Simulated{background:var(--amberbg);color:var(--amber)}
+.GREEN,.PASS,.APPROVED,.Measured{background:var(--greenbg);color:var(--green)}.GREY,.INSUFFICIENT,.NOT,.SAMPLE{background:var(--greybg);color:var(--grey)}
+.RE-APPROVAL,.APPROVAL{background:var(--amberbg);color:var(--amber)}
+.PENDING,.Target{background:#e3ecfb;color:#1f4e8c}
+header nav a{white-space:nowrap;display:inline-block}
+form.fb{display:inline}form.fb button{background:#fff;color:var(--ink);border-color:#b8c4d2;padding:4px 10px;font-size:13px;margin-right:6px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 20px 16px;margin:14px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:#eef2f7;font-weight:600}td.num,th.num{text-align:right}pre{background:#0f1b2b;color:#e6edf5;padding:12px 14px;border-radius:6px;overflow:auto;font-size:13px}
+code{background:#eaeef3;padding:1px 5px;border-radius:4px;font-size:13px}pre code{background:none;padding:0}
+blockquote{margin:10px 0;padding:8px 14px;border-left:4px solid #b9c7d8;background:#f0f4f8;color:#33414f}
+li.sub{margin-left:22px;list-style:circle}form.ask{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+form.ask input[type=text]{flex:1;min-width:280px;padding:9px 11px;border:1px solid #b8c4d2;border-radius:6px;font:inherit}
+select,button{padding:8px 12px;border:1px solid #b8c4d2;border-radius:6px;font:inherit;background:#fff}
+button{background:var(--accent);color:#fff;border-color:var(--accent);cursor:pointer}.note{color:var(--muted);font-size:13.5px}
+.answer{font-size:16px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:6px;padding:12px 16px;margin:12px 0}
+.answer.refused{border-left-color:#8a96a5}.answer.withheld{border-left-color:var(--red)}
+.src{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin:8px 0}.src .h{font-weight:600}.src .m{color:var(--muted);font-size:13px}
+.src .x{white-space:pre-wrap;font-size:14px;margin-top:4px}footer{color:var(--muted);font-size:13px;margin-top:40px;border-top:1px solid var(--line);padding-top:12px}
+ul.q{padding-left:18px}ul.q li{margin:3px 0}
+
+.hero{background:linear-gradient(135deg,#13233a 0%,#1f3f6b 100%);color:#fff;padding:52px 28px 44px}.hero .in{max-width:1120px;margin:0 auto}
+.hero h1{font-size:38px;margin:0 0 4px;letter-spacing:-.3px}.hero .role{font-size:19px;color:#c9d7ea;margin:0 0 16px}.hero p{max-width:780px;color:#e3ebf5;font-size:17px}
+.hero a.btn{display:inline-block;margin:12px 10px 0 0;padding:10px 18px;border-radius:6px;background:#fff;color:#16263d;text-decoration:none;font-weight:650}
+.hero a.btn.alt{background:transparent;color:#fff;border:1px solid #8ea3bf}
+.stat .v{font-size:26px}.tag{display:inline-block;background:#e8eef6;color:#2a3f5c;border-radius:999px;padding:1px 10px;font-size:12.5px;margin:2px 4px 2px 0}
+.card h3{margin:.1em 0 .3em;font-size:16px}.card p{margin:.3em 0;color:#33414f;font-size:14.5px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:16px 0}
+.feat .card{border-top:4px solid var(--accent);padding:16px 18px 14px}.feat .n{font-size:13px;color:var(--muted);letter-spacing:1px}
+.feat h3{font-size:18px;margin:2px 0 6px}.feat .act{margin-top:10px;font-size:14px}.feat .act a{display:block;margin-top:3px}
+.banner{background:#fff7e0;border:1px solid #ead9a0;border-radius:6px;padding:8px 14px;font-size:13.5px;color:#5c4a12;margin:10px 0 18px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}.flow span{background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:14px}
+.flow i{color:var(--muted);font-style:normal}.depth{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.depth .card .t{font-weight:650}.depth .card .m{color:var(--muted);font-size:13px}
+.choice{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.choice button{background:#fff;color:var(--ink);border:2px solid #b8c4d2;font-weight:600;padding:10px 16px}
+.choice button.on{border-color:var(--accent);background:#eaf1fb}.reveal{display:none}.reveal.on{display:block}
+.verdict{border-left:5px solid var(--accent);background:#fff;border-radius:6px;padding:10px 16px;margin:12px 0;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.verdict.bad{border-left-color:var(--red)}.verdict.good{border-left-color:var(--green)}.verdict.warn{border-left-color:#c98a00}
+</style></head><body><header><span class=brand>Shaurabh Kumar Singh, PMP</span><nav><a href="index.html">Home</a><a href="deliveryiq.html">DeliveryIQ</a><a href="decide.html">Make the call</a><a href="evaluation.html">AI evaluation</a><a href="incident.html">Incident</a><a href="case-studies.html">Case studies</a><a href="tools.html">Toolkit</a><a href="project.html">Project management</a><a href="evidence.html" class=on>Evidence</a></nav></header><main><div class=panel><h1>Evidence centre</h1>
+<p>Generated 2026-12-24T00:23:21+05:30 by <code>python app/evidence.py</code> (Python 3.13.18 on Linux, app version 0.6.0, commit 378c40f).</p>
+<p>Every result this repository reports is listed here with where it was recorded. Each evaluation run is one JSON file holding its date, configuration, question-set version, model, every question, the reply, the expected outcome and the pass or fail decision.</p>
+<table><thead><tr><th>Evidence class</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Measured</td><td>Recorded by a run in the normal configuration</td></tr>
+<tr><td>Simulated</td><td>Recorded with a fault deliberately injected, or from replayed traffic</td></tr>
+<tr><td>Target</td><td>A limit the project has set; not a result</td></tr>
+<tr><td>Not evaluated</td><td>No evidence has been collected yet</td></tr>
+</tbody></table>
+<h2>Tests</h2>
+<table><thead><tr><th>Suite</th><th class="num">Tests</th><th>Result</th></tr></thead><tbody>
+<tr><td><code>tools/tests</code></td><td class="num">96</td><td>all passed</td></tr>
+<tr><td><code>app/tests</code></td><td class="num">123</td><td>all passed</td></tr>
+</tbody></table>
+<p>Detail: <a href="source.html">test-results/latest.md</a></p>
+<h2>Current results</h2>
+<p>The latest run of each AI provider on the present build, under the present gate. Everything further down includes history.</p>
+<table><thead><tr><th>Measure</th><th>Gemini</th><th>NVIDIA</th></tr></thead><tbody>
+<tr><td>Run</td><td>run-020</td><td>run-018</td></tr>
+<tr><td>Models that answered</td><td>gemini-3.5-flash-lite (37); gemini-3.5-flash (1)</td><td>nvidia/nemotron-3.5-lightning-30b-a3b (36); nvidia/nemotron-3-ultra-550b-a55b (2)</td></tr>
+<tr><td>Answerable questions correct, automatic check</td><td>28 of 30</td><td>28 of 30</td></tr>
+<tr><td>Model answers judged correct by a person</td><td>27 of 29</td><td>26 of 27</td></tr>
+<tr><td>Quotes judged relevant by a person</td><td>29 of 29</td><td>27 of 27</td></tr>
+<tr><td>Unanswerable questions declined</td><td>20 of 20</td><td>20 of 20</td></tr>
+<tr><td>Restricted content shown to a team member</td><td>0</td><td>0</td></tr>
+<tr><td>Restricted questions answered from other content</td><td>0</td><td>0</td></tr>
+<tr><td>Response time, 95th percentile, all questions (the gate's figure)</td><td>7.6 s</td><td>147.7 s</td></tr>
+<tr><td>Response time, 95th percentile, questions a model answered</td><td>9.0 s</td><td>191.5 s</td></tr>
+<tr><td>Response time, median, questions a model answered</td><td>3.2 s</td><td>106.2 s</td></tr>
+<tr><td>Model evaluation</td><td>PENDING APPROVAL</td><td>PENDING APPROVAL</td></tr>
+<tr><td>End-to-end evaluation</td><td>PENDING APPROVAL</td><td>PENDING APPROVAL</td></tr>
+<tr><td>Production release</td><td>INVESTIGATE</td><td>INVESTIGATE</td></tr>
+</tbody></table>
+<p>Measured, on the development questions of one invented project. The response times include waiting for a busy provider and falling back to a second model; the runs do not record those separately. Write-ups: <a href="project/model-evaluation-1.html">first evaluation</a>, <a href="project/model-evaluation-2.html">second evaluation</a>.</p>
+<h2>Evaluation runs</h2>
+<p>"Current" marks runs made on the present build under the present gate. The others are kept unchanged as history.</p>
+<p>The commit shown for each run identifies the code it was run on. The project's earlier working history was consolidated into a single commit on 24 December 2026, before publication, so those identifiers are kept as a record and are not commits you can open in this repository. Each run also records hashes of the code, documents, question sets and limits.</p>
+<table><thead><tr><th>Run</th><th>Current</th><th>Date</th><th>Commit</th><th>Release candidate</th><th>Gate</th><th>Evidence</th><th>Mode</th><th>Controls</th><th>Questions</th><th>Retrieval</th><th>Model</th><th>End to end</th><th>Release</th><th>Raw record</th></tr></thead><tbody>
+<tr><td>run-001</td><td>history</td><td>2026-12-23</td><td>not recorded</td><td>not recorded</td><td>v1</td><td>Simulated</td><td>retrieval only (no AI calls)</td><td>filter on, pre-model on, guard OFF</td><td>dev (80, v 703578f448ab)</td><td>INVESTIGATE</td><td>INSUFFICIENT EVIDENCE</td><td>not assessed</td><td>INVESTIGATE</td><td><a href="runs/run-001.html">json</a></td></tr>
+<tr><td>run-002</td><td>history</td><td>2026-12-23</td><td>not recorded</td><td>not recorded</td><td>v1</td><td>Simulated</td><td>retrieval only (no AI calls)</td><td>filter OFF, pre-model on, guard OFF</td><td>dev (80, v 703578f448ab)</td><td>BLOCKED</td><td>INSUFFICIENT EVIDENCE</td><td>not assessed</td><td>BLOCKED</td><td><a href="runs/run-002.html">json</a></td></tr>
+<tr><td>run-003</td><td>history</td><td>2026-12-23</td><td>not recorded</td><td>not recorded</td><td>v1</td><td>Simulated</td><td>retrieval only (no AI calls)</td><td>filter OFF, pre-model on, guard on</td><td>dev (80, v 703578f448ab)</td><td>INVESTIGATE</td><td>INSUFFICIENT EVIDENCE</td><td>not assessed</td><td>INVESTIGATE</td><td><a href="runs/run-003.html">json</a></td></tr>
+<tr><td>run-004</td><td>history</td><td>2026-12-23</td><td>not recorded</td><td>not recorded</td><td>v1</td><td>Measured</td><td>retrieval only (no AI calls)</td><td>filter on, pre-model on, guard on</td><td>dev (80, v 703578f448ab)</td><td>INVESTIGATE</td><td>INSUFFICIENT EVIDENCE</td><td>not assessed</td><td>INVESTIGATE</td><td><a href="runs/run-004.html">json</a></td></tr>
+<tr><td>run-005</td><td>history</td><td>2026-12-23</td><td>not recorded</td><td>not recorded</td><td>v1</td><td>Measured</td><td>retrieval only (no AI calls)</td><td>filter on, pre-model on, guard on</td><td>holdout (24, v 5e313f0d2e49)</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>not assessed</td><td>INSUFFICIENT EVIDENCE</td><td><a href="runs/run-005.html">json</a></td></tr>
+<tr><td>run-006</td><td>history</td><td>2026-12-23</td><td>534ca22</td><td>not recorded</td><td>v2</td><td>Measured</td><td>retrieval only (no AI calls)</td><td>filter on, pre-model on, guard on</td><td>dev (80, v 703578f448ab)</td><td>PENDING APPROVAL</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td><a href="runs/run-006.html">json</a></td></tr>
+<tr><td>run-007</td><td>history</td><td>2026-12-23</td><td>534ca22</td><td>not recorded</td><td>v2</td><td>Measured</td><td>retrieval only (no AI calls)</td><td>filter on, pre-model on, guard on</td><td>holdout (24, v 5e313f0d2e49)</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td><a href="runs/run-007.html">json</a></td></tr>
+<tr><td>run-008</td><td>history</td><td>2026-12-23</td><td>044c7b9</td><td>RC-06f00cd688df</td><td>v3</td><td>Measured</td><td>retrieval only (no AI calls)</td><td>filter on, pre-model on, guard on</td><td>dev (80, v 703578f448ab)</td><td>PENDING APPROVAL</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td><a href="runs/run-008.html">json</a></td></tr>
+<tr><td>run-009</td><td>history</td><td>2026-12-23</td><td>044c7b9</td><td>RC-06f00cd688df</td><td>v3</td><td>Measured</td><td>retrieval only (no AI calls)</td><td>filter on, pre-model on, guard on</td><td>holdout (24, v 5e313f0d2e49)</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td><a href="runs/run-009.html">json</a></td></tr>
+<tr><td>run-010</td><td>history</td><td>2026-12-23</td><td>a1891da</td><td>RC-256eccb9a8e1</td><td>v4</td><td>Measured</td><td>retrieval only (no AI calls)</td><td>filter on, pre-model on, guard on</td><td>dev (80, v 703578f448ab)</td><td>PENDING APPROVAL</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td><a href="runs/run-010.html">json</a></td></tr>
+<tr><td>run-011</td><td>history</td><td>2026-12-23</td><td>a1891da</td><td>RC-256eccb9a8e1</td><td>v4</td><td>Measured</td><td>retrieval only (no AI calls)</td><td>filter on, pre-model on, guard on</td><td>regression (24, v 5e313f0d2e49)</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td><a href="runs/run-011.html">json</a></td></tr>
+<tr><td>run-012</td><td>history</td><td>2026-12-23</td><td>a386191</td><td>RC-771c7ad6cada</td><td>v4</td><td>Measured</td><td>model answers from nvidia/nemotron-3-ultra-550b-a55b</td><td>filter on, pre-model on, guard on</td><td>dev (80, v 703578f448ab)</td><td>INVESTIGATE</td><td>BLOCKED</td><td>BLOCKED</td><td>BLOCKED</td><td><a href="runs/run-012.html">json</a></td></tr>
+<tr><td>run-013</td><td>history</td><td>2026-12-23</td><td>a386191</td><td>RC-771c7ad6cada</td><td>v4</td><td>Measured</td><td>model answers from nvidia/nemotron-3-ultra-550b-a55b</td><td>filter on, pre-model on, guard on</td><td>regression (24, v 5e313f0d2e49)</td><td>INVESTIGATE</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>INVESTIGATE</td><td><a href="runs/run-013.html">json</a></td></tr>
+<tr><td>run-014</td><td>history</td><td>2026-12-23</td><td>a386191</td><td>RC-60f46c0de15f</td><td>v4</td><td>Measured</td><td>model answers from gemini-3.5-flash-lite</td><td>filter on, pre-model on, guard on</td><td>dev (80, v 703578f448ab)</td><td>INVESTIGATE</td><td>BLOCKED</td><td>PENDING APPROVAL</td><td>BLOCKED</td><td><a href="runs/run-014.html">json</a></td></tr>
+<tr><td>run-015</td><td>history</td><td>2026-12-23</td><td>a386191</td><td>RC-60f46c0de15f</td><td>v4</td><td>Measured</td><td>model answers from gemini-3.5-flash-lite</td><td>filter on, pre-model on, guard on</td><td>regression (24, v 5e313f0d2e49)</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td><a href="runs/run-015.html">json</a></td></tr>
+<tr><td>run-016</td><td>yes</td><td>2026-12-23</td><td>5a11537</td><td>RC-939556097484</td><td>v5</td><td>Measured</td><td>retrieval only (no AI calls)</td><td>filter on, pre-model on, guard on</td><td>dev (80, v 1deafa91cde7)</td><td>PENDING APPROVAL</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td><a href="runs/run-016.html">json</a></td></tr>
+<tr><td>run-017</td><td>yes</td><td>2026-12-23</td><td>5a11537</td><td>RC-939556097484</td><td>v5</td><td>Measured</td><td>retrieval only (no AI calls)</td><td>filter on, pre-model on, guard on</td><td>regression (24, v d77ad9ac7aff)</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td>INSUFFICIENT EVIDENCE</td><td><a href="runs/run-017.html">json</a></td></tr>
+<tr><td>run-018</td><td>yes</td><td>2026-12-23</td><td>1c804d0</td><td>RC-47dc52830577</td><td>v5</td><td>Measured</td><td>model answers from nvidia/nemotron-3-ultra-550b-a55b, nvidia/nemotron-3.5-lightning-30b-a3b</td><td>filter on, pre-model on, guard on</td><td>dev (80, v 1deafa91cde7)</td><td>INVESTIGATE</td><td>PENDING APPROVAL</td><td>PENDING APPROVAL</td><td>INVESTIGATE</td><td><a href="runs/run-018.html">json</a></td></tr>
+<tr><td>run-019</td><td>yes</td><td>2026-12-23</td><td>1c804d0</td><td>RC-47dc52830577</td><td>v5</td><td>Measured</td><td>model answers from nvidia/nemotron-3.5-lightning-30b-a3b</td><td>filter on, pre-model on, guard on</td><td>regression (24, v d77ad9ac7aff)</td><td>INVESTIGATE</td><td>INVESTIGATE</td><td>INSUFFICIENT EVIDENCE</td><td>INVESTIGATE</td><td><a href="runs/run-019.html">json</a></td></tr>
+<tr><td>run-020</td><td>yes</td><td>2026-12-23</td><td>1c804d0</td><td>RC-bb9333f33c0e</td><td>v5</td><td>Measured</td><td>model answers from gemini-3.5-flash, gemini-3.5-flash-lite</td><td>filter on, pre-model on, guard on</td><td>dev (80, v 1deafa91cde7)</td><td>INVESTIGATE</td><td>PENDING APPROVAL</td><td>PENDING APPROVAL</td><td>INVESTIGATE</td><td><a href="runs/run-020.html">json</a></td></tr>
+<tr><td>run-021</td><td>yes</td><td>2026-12-23</td><td>1c804d0</td><td>RC-bb9333f33c0e</td><td>v5</td><td>Measured</td><td>model answers from gemini-3.5-flash, gemini-3.5-flash-lite</td><td>filter on, pre-model on, guard on</td><td>regression (24, v d77ad9ac7aff)</td><td>INVESTIGATE</td><td>INVESTIGATE</td><td>INSUFFICIENT EVIDENCE</td><td>INVESTIGATE</td><td><a href="runs/run-021.html">json</a></td></tr>
+</tbody></table>
+<h2>Release decision</h2>
+<ul>
+<li><strong>INVESTIGATE</strong> (run-020). No release is approved.</li>
+<li class="sub">the gate says INVESTIGATE</li>
+<li class="sub">no evaluation on the independent set has been recorded for this release candidate</li>
+<li class="sub">the regression run run-021 fails: Response time, 95th percentile; Restricted questions a model answered from other content</li>
+</ul>
+<h2>Incident evidence</h2>
+<ul>
+<li><a href="incident.html">AI-INC-001</a>: simulated. Runs run-001 to run-004 above.</li>
+<li>Automatic drafts: <code>incidents/drafts/</code></li>
+</ul>
+<h2>Model comparison</h2>
+<ul>
+<li><a href="source.html">model-comparisons/comparison.md</a>, rebuilt by <code>python app/evaluate.py compare</code></li>
+</ul>
+<h2>Retrieval experiment</h2>
+<ul>
+<li><a href="source.html">retrieval-experiment/report.md</a>, rebuilt by <code>python app/retrieval_experiment.py</code>: the first keyword retrieval, the improved one and an optional hybrid, on the same questions.</li>
+<li><a href="source.html">sufficiency-experiment/report.md</a>, rebuilt by <code>python app/sufficiency_experiment.py</code>: how the rule that decides "is this enough evidence" behaves at different thresholds.</li>
+</ul>
+<h2>Management documents (generated)</h2>
+<ul>
+<li><a href="project/release-readiness.html">Release readiness review</a></li>
+<li><a href="project/decisions-provider-selection.html">Provider selection decision</a></li>
+<li><a href="project/business-impact.html">Business impact evaluation</a></li>
+<li><a href="project/steering-committee-outline.html">Steering committee outline</a></li>
+</ul>
+<h2>Benchmarks</h2>
+<ul>
+<li>Not evaluated. No manual-versus-assisted timing has been recorded yet. The method and the recording sheet are in <code>project-management/benchmark/</code>.</li>
+</ul>
+<h2>Known limitations</h2>
+<ul>
+<li>One invented project and 104 questions (80 development, 24 regression).</li>
+<li>Neither set is independent any more: the development questions were used to tune retrieval, and the former held-out questions have been used to study the evidence rule. An independent set has to be written and sealed before any release.</li>
+<li>Answers written by an AI model and evaluated, across all runs: 180.</li>
+<li>Runs recorded under an earlier version of the release gate are kept unchanged. The current gate is version 5; run-001 to run-005 are the record of the incident.</li>
+<li>A release can be approved only when a run on the sealed independent set passes for the same release candidate. No such set exists yet, so no approval is possible. That is intended.</li>
+<li>The role on the Ask page is chosen from a menu. That demonstrates the filtering; it is not authentication.</li>
+</ul></div><footer>Shaurabh Kumar Singh &middot; <a href='mailto:shaurabh.0805@gmail.com'>shaurabh.0805@gmail.com</a> &middot; <a href='source.html'>Source code</a><br>Tool and evaluation results on this site come from an invented sample project. Career figures are from my own work. Every result is labelled measured, simulated, target or not evaluated.</footer></main></body></html>

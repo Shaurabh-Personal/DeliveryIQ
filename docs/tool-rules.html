@@ -1,0 +1,182 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Tool rules | Shaurabh Kumar Singh</title><meta name=description content='Shaurabh Kumar Singh, PMP. Project Manager for enterprise software and AI/ML projects.'><style>
+:root{--ink:#1b2430;--muted:#5d6b7c;--line:#dfe5ec;--bg:#f5f7fa;--card:#fff;--accent:#1f4e8c;
+--red:#b3261e;--redbg:#fde8e6;--amber:#8a5a00;--amberbg:#fff1d0;--green:#1b6b3a;--greenbg:#dff3e6;--grey:#4a5563;--greybg:#e8ecf1}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent)}header{background:#16263d;color:#fff;padding:14px 28px;display:flex;gap:28px;align-items:baseline;flex-wrap:wrap}
+header .brand{font-weight:700;font-size:18px;letter-spacing:.2px}header nav a{color:#c9d7ea;text-decoration:none;margin-right:18px}
+header nav a.on,header nav a:hover{color:#fff;border-bottom:2px solid #7fb0ee;padding-bottom:2px}
+main{max-width:1120px;margin:0 auto;padding:24px 28px 60px}h1{font-size:24px;margin:.2em 0 .5em}h2{font-size:18px;margin:1.6em 0 .5em}
+h3{font-size:15px;margin:1.2em 0 .4em}.sub{color:var(--muted);margin-top:-6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.card .k{color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.5px}.card .v{font-size:22px;font-weight:650;margin:2px 0}
+.card .d{color:var(--muted);font-size:13.5px}.card a{font-size:13.5px}
+.pill{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12.5px;font-weight:650}
+.RED,.BLOCKED,.FAIL{background:var(--redbg);color:var(--red)}.AMBER,.INVESTIGATE,.Simulated{background:var(--amberbg);color:var(--amber)}
+.GREEN,.PASS,.APPROVED,.Measured{background:var(--greenbg);color:var(--green)}.GREY,.INSUFFICIENT,.NOT,.SAMPLE{background:var(--greybg);color:var(--grey)}
+.RE-APPROVAL,.APPROVAL{background:var(--amberbg);color:var(--amber)}
+.PENDING,.Target{background:#e3ecfb;color:#1f4e8c}
+header nav a{white-space:nowrap;display:inline-block}
+form.fb{display:inline}form.fb button{background:#fff;color:var(--ink);border-color:#b8c4d2;padding:4px 10px;font-size:13px;margin-right:6px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 20px 16px;margin:14px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:#eef2f7;font-weight:600}td.num,th.num{text-align:right}pre{background:#0f1b2b;color:#e6edf5;padding:12px 14px;border-radius:6px;overflow:auto;font-size:13px}
+code{background:#eaeef3;padding:1px 5px;border-radius:4px;font-size:13px}pre code{background:none;padding:0}
+blockquote{margin:10px 0;padding:8px 14px;border-left:4px solid #b9c7d8;background:#f0f4f8;color:#33414f}
+li.sub{margin-left:22px;list-style:circle}form.ask{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+form.ask input[type=text]{flex:1;min-width:280px;padding:9px 11px;border:1px solid #b8c4d2;border-radius:6px;font:inherit}
+select,button{padding:8px 12px;border:1px solid #b8c4d2;border-radius:6px;font:inherit;background:#fff}
+button{background:var(--accent);color:#fff;border-color:var(--accent);cursor:pointer}.note{color:var(--muted);font-size:13.5px}
+.answer{font-size:16px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:6px;padding:12px 16px;margin:12px 0}
+.answer.refused{border-left-color:#8a96a5}.answer.withheld{border-left-color:var(--red)}
+.src{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin:8px 0}.src .h{font-weight:600}.src .m{color:var(--muted);font-size:13px}
+.src .x{white-space:pre-wrap;font-size:14px;margin-top:4px}footer{color:var(--muted);font-size:13px;margin-top:40px;border-top:1px solid var(--line);padding-top:12px}
+ul.q{padding-left:18px}ul.q li{margin:3px 0}
+
+.hero{background:linear-gradient(135deg,#13233a 0%,#1f3f6b 100%);color:#fff;padding:52px 28px 44px}.hero .in{max-width:1120px;margin:0 auto}
+.hero h1{font-size:38px;margin:0 0 4px;letter-spacing:-.3px}.hero .role{font-size:19px;color:#c9d7ea;margin:0 0 16px}.hero p{max-width:780px;color:#e3ebf5;font-size:17px}
+.hero a.btn{display:inline-block;margin:12px 10px 0 0;padding:10px 18px;border-radius:6px;background:#fff;color:#16263d;text-decoration:none;font-weight:650}
+.hero a.btn.alt{background:transparent;color:#fff;border:1px solid #8ea3bf}
+.stat .v{font-size:26px}.tag{display:inline-block;background:#e8eef6;color:#2a3f5c;border-radius:999px;padding:1px 10px;font-size:12.5px;margin:2px 4px 2px 0}
+.card h3{margin:.1em 0 .3em;font-size:16px}.card p{margin:.3em 0;color:#33414f;font-size:14.5px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:16px 0}
+.feat .card{border-top:4px solid var(--accent);padding:16px 18px 14px}.feat .n{font-size:13px;color:var(--muted);letter-spacing:1px}
+.feat h3{font-size:18px;margin:2px 0 6px}.feat .act{margin-top:10px;font-size:14px}.feat .act a{display:block;margin-top:3px}
+.banner{background:#fff7e0;border:1px solid #ead9a0;border-radius:6px;padding:8px 14px;font-size:13.5px;color:#5c4a12;margin:10px 0 18px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}.flow span{background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:14px}
+.flow i{color:var(--muted);font-style:normal}.depth{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.depth .card .t{font-weight:650}.depth .card .m{color:var(--muted);font-size:13px}
+.choice{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.choice button{background:#fff;color:var(--ink);border:2px solid #b8c4d2;font-weight:600;padding:10px 16px}
+.choice button.on{border-color:var(--accent);background:#eaf1fb}.reveal{display:none}.reveal.on{display:block}
+.verdict{border-left:5px solid var(--accent);background:#fff;border-radius:6px;padding:10px 16px;margin:12px 0;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.verdict.bad{border-left-color:var(--red)}.verdict.good{border-left-color:var(--green)}.verdict.warn{border-left-color:#c98a00}
+</style></head><body><header><span class=brand>Shaurabh Kumar Singh, PMP</span><nav><a href="index.html">Home</a><a href="deliveryiq.html">DeliveryIQ</a><a href="decide.html">Make the call</a><a href="evaluation.html">AI evaluation</a><a href="incident.html">Incident</a><a href="case-studies.html">Case studies</a><a href="tools.html" class=on>Toolkit</a><a href="project.html">Project management</a><a href="evidence.html">Evidence</a></nav></header><main><div class=panel><h1>Project management tools</h1>
+<p>Ten command-line tools for routine project management work. Each reads a file you already have and writes a first draft for you to review.</p>
+<table><thead><tr><th>Tool</th><th>Run it on the sample data</th></tr></thead><tbody>
+<tr><td><a href="source.html">Status report writer</a></td><td><code>python tools/status-report/status_report.py tools/status-report/sample-data/issues.csv --as-of 2027-01-15</code></td></tr>
+<tr><td><a href="source.html">Meeting notes to actions</a></td><td><code>python tools/meeting-actions/meeting_actions.py tools/meeting-actions/sample-data/2027-01-14-steering-review.md</code></td></tr>
+<tr><td><a href="source.html">Risk register assistant</a></td><td><code>python tools/risk-register/risk_register.py tools/risk-register/sample-data/project-brief.md</code></td></tr>
+<tr><td><a href="source.html">Scope change analyzer</a></td><td><code>python tools/scope-change/scope_change.py tools/scope-change/sample-data/baseline.json tools/scope-change/sample-data/change-request.json</code></td></tr>
+<tr><td><a href="source.html">Earned value tracker</a></td><td><code>python tools/earned-value/earned_value.py tools/earned-value/sample-data/plan.csv --as-of 2027-01-15</code></td></tr>
+<tr><td><a href="source.html">Capacity and allocation planner</a></td><td><code>python tools/capacity-planner/capacity_planner.py tools/capacity-planner/sample-data --from 2027-01-18 --what-if tools/capacity-planner/sample-data/new-project.json</code></td></tr>
+<tr><td><a href="source.html">Cross-team dependency map</a></td><td><code>python tools/dependency-map/dependency_map.py tools/dependency-map/sample-data/dependencies.csv --as-of 2027-01-15</code></td></tr>
+<tr><td><a href="source.html">Estimate calibration</a></td><td><code>python tools/estimate-calibration/estimate_calibration.py tools/estimate-calibration/sample-data/history.csv --estimate 9 --type Integration</code></td></tr>
+<tr><td><a href="source.html">Lessons-learned miner</a></td><td><code>python tools/lessons-learned/lessons_learned.py tools/lessons-learned/sample-data/retros</code></td></tr>
+<tr><td><a href="source.html">Project control room</a></td><td><code>python tools/control-room/control_room.py tools/control-room/sample-data/project.json</code></td></tr>
+</tbody></table>
+<p>Run all ten and refresh <a href="source.html"><code>/sample-outputs</code></a>: <code>python tools/run_demo.py</code></p>
+<p>Run the tests: <code>python -m unittest discover -s tools/tests -v</code></p>
+<p>Requirements: Python 3.9 or later. No packages to install. Run the commands from the repository root.</p>
+<h2>What each tool does, and the rule behind it</h2>
+<p><strong>Status report writer.</strong> Reads an issue export and reports progress by workstream, blocked and overdue items, what is due in the next seven days and open work per person.</p>
+<ul>
+<li>Status rule: RED when three or more items are blocked, or when at least two items are overdue and they are more than a quarter of the open work. AMBER when anything is blocked or overdue. GREEN otherwise.</li>
+<li>It flags anyone with more than three open items and any work with no owner.</li>
+<li>High-priority items that are blocked or overdue are listed as needing a decision.</li>
+</ul>
+<p><strong>Meeting notes to actions.</strong> Reads plain notes and extracts decisions, action items, open questions and risks.</p>
+<ul>
+<li>An action is a line labelled <code>Action:</code> or a line of the form "Name to ..." or "Name will ..." where the name is an attendee.</li>
+<li>Due dates such as "by Friday", "by 19 Jan" and "next week" are resolved against the meeting date.</li>
+<li>Any action with no owner or no date is flagged, because that is the action that will not happen.</li>
+</ul>
+<p><strong>Risk register assistant.</strong> Reads a project brief and drafts a RAID log.</p>
+<ul>
+<li>It matches the brief against a library of twelve common project risk patterns in <a href="source.html"><code>risk_library.json</code></a>, which you can edit.</li>
+<li>Each risk is scored as probability times impact on 1 to 5 scales: 15 or more is High, 8 to 14 Medium, under 8 Low.</li>
+<li>Each risk quotes the sentence that triggered it, with a response and an early warning sign.</li>
+<li>It also lists what the brief leaves out, such as budget or an out-of-scope statement.</li>
+</ul>
+<p><strong>Scope change analyzer.</strong> Compares a change request with the plan baseline.</p>
+<ul>
+<li>Effort uses a three-point estimate: (optimistic + 4 x likely + pessimistic) / 6.</li>
+<li>Capacity is working days to the deadline, times people, times the share of the day spent on project work.</li>
+<li>Recommendation rule: absorb the change if it fits with the contingency intact. If not, a must-have change swaps out lower-priority work that has not started, or moves the date when there is nothing to swap. Anything else is deferred.</li>
+</ul>
+<p><strong>Earned value tracker.</strong> Compares planned value, earned value and actual cost for a task plan.</p>
+<ul>
+<li>Planned value spreads each task's budget evenly over its working days. Earned value is budget times percent complete.</li>
+<li>SPI = EV / PV and CPI = EV / AC. An index of 0.95 or more is GREEN, 0.85 to 0.94 AMBER, below 0.85 RED.</li>
+<li>Forecast cost is budget divided by CPI. Forecast finish stretches the planned duration by 1 / SPI. Both assume the pace so far continues.</li>
+<li>TCPI shows the efficiency needed on the remaining work to finish on budget.</li>
+</ul>
+<p><strong>Capacity and allocation planner.</strong> Adds up each person's committed days per week across projects and compares them with available days, less time off.</p>
+<ul>
+<li>A person is over-allocated in any week where committed days exceed available days, and is listed as available when under half-allocated over the period.</li>
+<li>The what-if check compares a new project's weekly need per team with that team's free days. Spare time on one person does not cancel overload on another.</li>
+<li>If the project does not fit, it reports the shortfall by team and week and the earliest start, within twelve weeks, that fits without moving anyone.</li>
+</ul>
+<p><strong>Cross-team dependency map.</strong> Treats work items and their dependencies as a graph.</p>
+<ul>
+<li>It finds circular dependencies, items due before something they depend on, and unfinished work waiting behind a blocked or late item.</li>
+<li>It ranks items by how many unfinished items wait on them, directly or indirectly, and reports the longest chain and the hand-offs between teams.</li>
+<li>The map is a Mermaid diagram, which GitHub renders.</li>
+</ul>
+<p><strong>Estimate calibration.</strong> Compares estimates with actuals by type of work.</p>
+<ul>
+<li>The typical factor is the median of actual divided by estimate. The cautious factor is the 80th percentile.</li>
+<li>A type with fewer than five finished items uses the overall factors, because a small sample is not a pattern.</li>
+<li>The factors file feeds the scope change analyzer through <code>--calibration</code>.</li>
+</ul>
+<p><strong>Lessons-learned miner.</strong> Reads retrospective notes across releases and counts recurring problems.</p>
+<ul>
+<li>Problems are matched to themes by keyword from <a href="source.html"><code>themes.json</code></a>, which you can edit. A theme seen in three or more retrospectives is recurring.</li>
+<li>Trend compares the first half of the retrospectives with the second half.</li>
+<li>Actions that share most of their key words across two retrospectives are reported as agreed more than once.</li>
+<li>Anything the keywords do not recognise is listed separately so that it is not lost.</li>
+</ul>
+<p><strong>Project control room.</strong> Runs the other tools over one project's files and writes a one-page weekly brief.</p>
+<ul>
+<li>Overall status is the worst of three signals: work items, schedule (SPI) and cost (CPI).</li>
+<li>"Needs a decision" combines high-priority blocked or overdue items, change requests awaiting approval and items holding up other work.</li>
+</ul>
+<h2>Optional AI</h2>
+<p>No tool calls an AI model unless you add <code>--ai</code>. Without it, everything above still works and nothing leaves your machine.</p>
+<pre>--ai gemini            one provider
+--ai gemini,nvidia     two or more, cross-checked against each other
+--ai all               every provider that has a key set</pre>
+<p>Providers: <code>gemini</code>, <code>nvidia</code> (Nemotron models), <code>tokenharbor</code>, <code>openai</code>, <code>claude</code>. NVIDIA and Token Harbor use the same request format as OpenAI, so they share its code path.</p>
+<pre>python tools/check_ai.py     which providers and models work with your keys</pre>
+<h3>The design rule</h3>
+<p>Code does the arithmetic; AI reads and writes text; code then checks the AI.</p>
+<ul>
+<li><strong>A model is never asked for a number.</strong> Dates, sums, scores, capacity and forecasts are always calculated by the tool.</li>
+<li><strong>Every extracted item must quote its source.</strong> When a model pulls an action, a risk or a work type out of text, it must return the sentence it came from. The tool checks that the sentence is really in the source, word for word, and drops the item if it is not.</li>
+<li><strong>Every drafted figure is checked.</strong> When a model writes a summary, each figure in it is compared with the figures in the tool's own report. Any that do not match are listed under the draft.</li>
+<li><strong>Two providers check each other.</strong> With two providers, such as <code>gemini,nvidia</code>, the report shows which provider found each item, and an item found by both is marked with both names.</li>
+</ul>
+<h3>What AI adds to each tool</h3>
+<table><thead><tr><th>Tool</th><th>With <code>--ai</code></th><th>How it is checked</th></tr></thead><tbody>
+<tr><td>Meeting notes to actions</td><td>Reads unlabelled notes and transcripts and extracts decisions, actions, questions and risks the rules miss</td><td>Quote must be in the notes; owner must be in the notes; due dates are computed by the tool from the quoted phrase</td></tr>
+<tr><td>Risk register assistant</td><td>Proposes risks specific to this project, beyond the pattern library</td><td>Quote must be in the brief; scores must be 1 to 5; score, level and ranking are recalculated</td></tr>
+<tr><td>Lessons-learned miner</td><td>Assigns each problem to a theme, catching wording the keyword list does not know</td><td>Line numbers must exist; with two providers both must agree; a new theme needs at least two problems; counting stays in code</td></tr>
+<tr><td>Capacity and allocation planner</td><td>Proposes moves of work from overloaded people to free ones</td><td>Every move is simulated against the data and marked Verified, with its effect, or Rejected, with the reason</td></tr>
+<tr><td>Scope change analyzer</td><td>Classifies the change's work type, so the right calibration factor applies; rewords the reply for a business reader</td><td>Type must be one the team has history for and all providers must agree; figures in the reply are checked</td></tr>
+<tr><td>Status report writer</td><td>Four-sentence executive summary</td><td>Figure check</td></tr>
+<tr><td>Earned value tracker</td><td>Plain-language explanation for a sponsor</td><td>Figure check</td></tr>
+<tr><td>Cross-team dependency map</td><td>Where to act first</td><td>Figure check</td></tr>
+<tr><td>Estimate calibration</td><td>Questions for the next retrospective</td><td>Figure check</td></tr>
+<tr><td>Project control room</td><td>Runs the meeting and risk extraction above, and drafts a covering note</td><td>Same quote checks; figure check on the note</td></tr>
+</tbody></table>
+<h3>Set up the keys</h3>
+<ol>
+<li>Copy <code>.env.example</code> to <code>.env</code> in the repository root.</li>
+<li>Paste a key after each provider you use, for example <code>GEMINI_API_KEY=</code> and <code>NVIDIA_API_KEY=</code>.</li>
+<li>Run <code>python tools/check_ai.py</code>. It reports which providers answer and never prints a key.</li>
+</ol>
+<p><code>.env</code> is in <code>.gitignore</code>, so the keys are not committed. Never put a key in a script, a README or a chat.</p>
+<ul>
+<li>The shared code is in <a href="source.html"><code>ai_assist.py</code></a>. It uses only the Python standard library.</li>
+<li>Each provider has a default model, shown by <code>check_ai.py</code>. Override it in <code>.env</code> with <code>PM_GEMINI_MODEL</code>, <code>PM_NVIDIA_MODEL</code>, <code>PM_OPENAI_MODEL</code> or <code>PM_CLAUDE_MODEL</code>. Token Harbor is a gateway to many models and has no default: set <code>PM_TOKENHARBOR_MODEL</code>.</li>
+<li><strong>Model fallback.</strong> A model setting can be a comma-separated list. A busy model is retried; if it stays busy, is over its rate limit or is not available, the next model in the list is used and the tool says which one answered. Gemini defaults to <code>gemini-3.5-flash</code>, then <code>gemini-3.5-flash-lite</code>, then <code>gemini-3-flash-preview</code>. NVIDIA defaults to <code>nvidia/nemotron-3-ultra-550b-a55b</code>, then <code>nvidia/nemotron-3.5-lightning-30b-a3b</code>.</li>
+<li><strong>Last fallback is the rules.</strong> If no model answers, or a key is missing, the tool prints the reason and still produces the rule-based result.</li>
+<li>With <code>--ai</code>, the content of your input file is sent to the provider you choose. Do not use it on confidential project data without approval.</li>
+<li>The checks catch invented quotes and figures. They do not catch a real quote that is misread, so review AI rows before acting on them.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li>The inputs here are illustrative sample data.</li>
+<li>The rules are deliberately simple so they can be explained and tuned. They support a project manager's judgment and do not replace it.</li>
+<li>The meeting, risk and lessons-learned tools match patterns in text, so they miss items phrased in unusual ways. Read the source once before sending the result.</li>
+<li>The earned value and capacity figures are only as good as the percent complete and allocations entered.</li>
+</ul></div><footer>Shaurabh Kumar Singh &middot; <a href='mailto:shaurabh.0805@gmail.com'>shaurabh.0805@gmail.com</a> &middot; <a href='source.html'>Source code</a><br>Tool and evaluation results on this site come from an invented sample project. Career figures are from my own work. Every result is labelled measured, simulated, target or not evaluated.</footer></main></body></html>

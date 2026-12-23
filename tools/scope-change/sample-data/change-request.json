@@ -1,0 +1,9 @@
+{
+  "id": "CR-007",
+  "title": "Service manager dashboard for the pilot",
+  "requested_by": "Priya",
+  "priority": "must",
+  "work_type": "Feature",
+  "description": "Service managers at both pilot sites need a dashboard showing open alerts and planned visits, so that they can judge the pilot from day one.",
+  "estimate_days": {"optimistic": 6, "likely": 9, "pessimistic": 15}
+}

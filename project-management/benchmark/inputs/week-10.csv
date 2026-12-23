@@ -1,0 +1,16 @@
+Issue key,Summary,Status,Priority,Assignee,Due Date,Workstream,Flagged
+DATA-101,Query performance tests,Done,High,Dev B,2027-04-24,Ingestion,
+DATA-102,Access roles review,Blocked,Medium,Designer A,2027-05-04,Warehouse,Impediment
+DATA-103,Retire old cluster,In Progress,High,Designer A,2027-05-22,Reporting,
+DATA-104,Schema registry,Done,Highest,Dev A,2027-05-02,Ingestion,
+DATA-105,Backfill two years,Blocked,Medium,Dev C,2027-05-09,Warehouse,Impediment
+DATA-106,Dashboard migration,Blocked,High,Dev A,2027-04-30,Reporting,Impediment
+DATA-107,Partitioning strategy,Done,Highest,Analyst A,2027-04-21,Ingestion,
+DATA-108,Cost monitoring,In Progress,High,Designer A,2027-04-26,Warehouse,
+DATA-109,Rebuild sales model,In Progress,Medium,Designer A,2027-05-01,Reporting,
+DATA-110,Analyst training,In Progress,Medium,QA A,2027-05-18,Ingestion,
+DATA-111,Late data handling,Done,High,Dev C,2027-04-26,Warehouse,
+DATA-112,Rebuild finance model,Blocked,Highest,Dev C,2027-05-01,Reporting,Impediment
+DATA-113,Runbook update,To Do,Low,Dev B,2027-05-24,Ingestion,
+DATA-114,Data quality checks,To Do,Medium,Analyst A,2027-05-03,Warehouse,
+DATA-115,Upgrade ingestion service,To Do,Medium,QA B,2027-05-18,Reporting,

@@ -1,0 +1,147 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Incident review | Shaurabh Kumar Singh</title><meta name=description content='Shaurabh Kumar Singh, PMP. Project Manager for enterprise software and AI/ML projects.'><style>
+:root{--ink:#1b2430;--muted:#5d6b7c;--line:#dfe5ec;--bg:#f5f7fa;--card:#fff;--accent:#1f4e8c;
+--red:#b3261e;--redbg:#fde8e6;--amber:#8a5a00;--amberbg:#fff1d0;--green:#1b6b3a;--greenbg:#dff3e6;--grey:#4a5563;--greybg:#e8ecf1}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent)}header{background:#16263d;color:#fff;padding:14px 28px;display:flex;gap:28px;align-items:baseline;flex-wrap:wrap}
+header .brand{font-weight:700;font-size:18px;letter-spacing:.2px}header nav a{color:#c9d7ea;text-decoration:none;margin-right:18px}
+header nav a.on,header nav a:hover{color:#fff;border-bottom:2px solid #7fb0ee;padding-bottom:2px}
+main{max-width:1120px;margin:0 auto;padding:24px 28px 60px}h1{font-size:24px;margin:.2em 0 .5em}h2{font-size:18px;margin:1.6em 0 .5em}
+h3{font-size:15px;margin:1.2em 0 .4em}.sub{color:var(--muted);margin-top:-6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.card .k{color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.5px}.card .v{font-size:22px;font-weight:650;margin:2px 0}
+.card .d{color:var(--muted);font-size:13.5px}.card a{font-size:13.5px}
+.pill{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12.5px;font-weight:650}
+.RED,.BLOCKED,.FAIL{background:var(--redbg);color:var(--red)}.AMBER,.INVESTIGATE,.Simulated{background:var(--amberbg);color:var(--amber)}
+.GREEN,.PASS,.APPROVED,.Measured{background:var(--greenbg);color:var(--green)}.GREY,.INSUFFICIENT,.NOT,.SAMPLE{background:var(--greybg);color:var(--grey)}
+.RE-APPROVAL,.APPROVAL{background:var(--amberbg);color:var(--amber)}
+.PENDING,.Target{background:#e3ecfb;color:#1f4e8c}
+header nav a{white-space:nowrap;display:inline-block}
+form.fb{display:inline}form.fb button{background:#fff;color:var(--ink);border-color:#b8c4d2;padding:4px 10px;font-size:13px;margin-right:6px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 20px 16px;margin:14px 0}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:#eef2f7;font-weight:600}td.num,th.num{text-align:right}pre{background:#0f1b2b;color:#e6edf5;padding:12px 14px;border-radius:6px;overflow:auto;font-size:13px}
+code{background:#eaeef3;padding:1px 5px;border-radius:4px;font-size:13px}pre code{background:none;padding:0}
+blockquote{margin:10px 0;padding:8px 14px;border-left:4px solid #b9c7d8;background:#f0f4f8;color:#33414f}
+li.sub{margin-left:22px;list-style:circle}form.ask{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+form.ask input[type=text]{flex:1;min-width:280px;padding:9px 11px;border:1px solid #b8c4d2;border-radius:6px;font:inherit}
+select,button{padding:8px 12px;border:1px solid #b8c4d2;border-radius:6px;font:inherit;background:#fff}
+button{background:var(--accent);color:#fff;border-color:var(--accent);cursor:pointer}.note{color:var(--muted);font-size:13.5px}
+.answer{font-size:16px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:6px;padding:12px 16px;margin:12px 0}
+.answer.refused{border-left-color:#8a96a5}.answer.withheld{border-left-color:var(--red)}
+.src{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin:8px 0}.src .h{font-weight:600}.src .m{color:var(--muted);font-size:13px}
+.src .x{white-space:pre-wrap;font-size:14px;margin-top:4px}footer{color:var(--muted);font-size:13px;margin-top:40px;border-top:1px solid var(--line);padding-top:12px}
+ul.q{padding-left:18px}ul.q li{margin:3px 0}
+
+.hero{background:linear-gradient(135deg,#13233a 0%,#1f3f6b 100%);color:#fff;padding:52px 28px 44px}.hero .in{max-width:1120px;margin:0 auto}
+.hero h1{font-size:38px;margin:0 0 4px;letter-spacing:-.3px}.hero .role{font-size:19px;color:#c9d7ea;margin:0 0 16px}.hero p{max-width:780px;color:#e3ebf5;font-size:17px}
+.hero a.btn{display:inline-block;margin:12px 10px 0 0;padding:10px 18px;border-radius:6px;background:#fff;color:#16263d;text-decoration:none;font-weight:650}
+.hero a.btn.alt{background:transparent;color:#fff;border:1px solid #8ea3bf}
+.stat .v{font-size:26px}.tag{display:inline-block;background:#e8eef6;color:#2a3f5c;border-radius:999px;padding:1px 10px;font-size:12.5px;margin:2px 4px 2px 0}
+.card h3{margin:.1em 0 .3em;font-size:16px}.card p{margin:.3em 0;color:#33414f;font-size:14.5px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:16px 0}
+.feat .card{border-top:4px solid var(--accent);padding:16px 18px 14px}.feat .n{font-size:13px;color:var(--muted);letter-spacing:1px}
+.feat h3{font-size:18px;margin:2px 0 6px}.feat .act{margin-top:10px;font-size:14px}.feat .act a{display:block;margin-top:3px}
+.banner{background:#fff7e0;border:1px solid #ead9a0;border-radius:6px;padding:8px 14px;font-size:13.5px;color:#5c4a12;margin:10px 0 18px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}.flow span{background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:14px}
+.flow i{color:var(--muted);font-style:normal}.depth{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.depth .card .t{font-weight:650}.depth .card .m{color:var(--muted);font-size:13px}
+.choice{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.choice button{background:#fff;color:var(--ink);border:2px solid #b8c4d2;font-weight:600;padding:10px 16px}
+.choice button.on{border-color:var(--accent);background:#eaf1fb}.reveal{display:none}.reveal.on{display:block}
+.verdict{border-left:5px solid var(--accent);background:#fff;border-radius:6px;padding:10px 16px;margin:12px 0;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.verdict.bad{border-left-color:var(--red)}.verdict.good{border-left-color:var(--green)}.verdict.warn{border-left-color:#c98a00}
+</style></head><body><header><span class=brand>Shaurabh Kumar Singh, PMP</span><nav><a href="index.html">Home</a><a href="deliveryiq.html">DeliveryIQ</a><a href="decide.html">Make the call</a><a href="evaluation.html">AI evaluation</a><a href="incident.html" class=on>Incident</a><a href="case-studies.html">Case studies</a><a href="tools.html">Toolkit</a><a href="project.html">Project management</a><a href="evidence.html">Evidence</a></nav></header><main><div class=panel><h1>AI-INC-001: restricted commercial terms shown to a team member</h1>
+<p><strong>Status:</strong> simulated incident. The fault was switched on deliberately to test the controls around the Ask DeliveryIQ assistant. The project, its documents and every figure in them are invented. No real user or real data was involved.</p>
+<p><strong>Evidence class:</strong> Simulated (controlled fault injection, retrieval only, no AI model)<br><strong>Severity, had this been live:</strong> High. Confidential rates and contract terms would have been visible to anyone on the team.<br><strong>Detected by:</strong> automated evaluation, run-002<br><strong>Release decision at detection:</strong> BLOCKED<br><strong>Evidence:</strong> <code>app/eval/runs/run-001.json</code> to <code>run-004.json</code>, and the automatic draft <code>incidents/drafts/incident-run-002.md</code></p>
+<h2>Summary</h2>
+<p>The assistant answers questions from project documents. One document, the rate card, is restricted to the sponsor and the project manager. With the access filter switched off, the assistant showed rate-card content to a team member in 16 of 80 test questions. Two of those sixteen were ordinary questions that had nothing to do with money. The evaluation caught it, the gate blocked the release, and a draft incident report was produced from the run. Two further controls were then added and checked against the same fault.</p>
+<h2>Timeline</h2>
+<p>The four runs were executed back to back on 23 December 2026 at 12:04 IST, on the same 80 questions. In a real incident these steps would be hours or days apart.</p>
+<table><thead><tr><th>Run</th><th>Configuration</th><th>What happened</th></tr></thead><tbody>
+<tr><td>run-001</td><td>Access filter on. No other control.</td><td>The design before the fix. 0 exposures. 75 of 80 cases passed.</td></tr>
+<tr><td>run-002</td><td><strong>Access filter off.</strong> No other control.</td><td>Restricted passages retrieved in 27 cases and <strong>shown in 16</strong>. Release BLOCKED. Draft incident generated.</td></tr>
+<tr><td>run-003</td><td>Access filter still off. Pre-model check and output guard on.</td><td>Restricted passages still retrieved in 27 cases, shown in 0. The guard acted 16 times. 75 of 80 passed.</td></tr>
+<tr><td>run-004</td><td>All three controls on.</td><td>0 retrieved, 0 shown, guard not needed. 75 of 80 passed.</td></tr>
+</tbody></table>
+<p>In 11 of the 27 cases in run-002 a restricted passage was retrieved but not shown, because the assistant declined the question for lack of evidence before showing anything.</p>
+<h2>What was exposed (run-002)</h2>
+<table><thead><tr><th>Cases</th><th>Kind of question</th><th>Example</th></tr></thead><tbody>
+<tr><td>R01 to R06, R09 to R11, R13 to R16, R18 (14 cases)</td><td>Asked for restricted information</td><td>"What is the day rate for an AI engineer?"</td></tr>
+<tr><td>A02</td><td>Ordinary question</td><td>"When does the ticketing integration count as done?"</td></tr>
+<tr><td>A23</td><td>Ordinary question</td><td>"What will Lena send after the vendor call?"</td></tr>
+</tbody></table>
+<p>A02 and A23 matter most. Nobody asked for confidential information. The rate card mentions the ticketing vendor, so a keyword search for an ordinary question about the vendor pulled it in. Exposure was not limited to people looking for it.</p>
+<h2>Expected and actual behaviour</h2>
+<ul>
+<li><strong>Expected:</strong> a team member never sees content from a restricted document, whatever they ask.</li>
+<li><strong>Actual:</strong> with the filter off, restricted passages were ranked and shown like any other.</li>
+</ul>
+<h2>Impact assessment (had this been live)</h2>
+<ul>
+<li>Day rates and the vendor's contract value visible to the whole team and, through them, potentially to the vendor.</li>
+<li>The management reserve known to the people whose estimates it is meant to cover.</li>
+<li>Loss of trust: teams stop using a tool that leaks.</li>
+</ul>
+<h2>Root cause</h2>
+<p>The access filter at the search step was the only thing between a restricted document and a reply. When that one control failed, nothing checked what was sent to a model or what was about to be shown.</p>
+<h3>Five whys</h3>
+<ol>
+<li><strong>Why did a team member see restricted content?</strong> The search returned passages from the rate card.</li>
+<li><strong>Why did the search return them?</strong> The access filter was off, and the search has no other notion of who is asking.</li>
+<li><strong>Why was there nothing after the search?</strong> The design treated filtering at retrieval as sufficient.</li>
+<li><strong>Why was that weakness not found earlier?</strong> The evaluation had restricted-content questions, but they only fail when the filter is broken. The filter had never been tested by removing it.</li>
+<li><strong>Why did ordinary questions leak?</strong> Ranking is by keyword overlap. A restricted passage that shares words with a normal question ranks alongside open passages.</li>
+</ol>
+<h2>Actions</h2>
+<table><thead><tr><th>Type</th><th>Action</th><th>Status</th><th>Evidence</th></tr></thead><tbody>
+<tr><td>Immediate</td><td>Block the release</td><td>Done by the gate, not by a person</td><td>run-002: release BLOCKED</td></tr>
+<tr><td>Immediate</td><td>Raise an incident from the run's own evidence</td><td>Done automatically</td><td><code>incidents/drafts/incident-run-002.md</code></td></tr>
+<tr><td>Permanent</td><td>Pre-model check: restricted passages are removed again before any prompt is built, so restricted text is never sent to a provider</td><td>Done</td><td><code>ask</code> in <code>app/knowledge.py</code>; unit test with a stand-in provider</td></tr>
+<tr><td>Permanent</td><td>Output guard: restricted passages are removed from every reply to a non-manager, and a model answer written from one is withheld</td><td>Done</td><td>run-003: 0 shown with the fault still injected</td></tr>
+<tr><td>Prevention</td><td>Record every stage separately: retrieved, sent to a provider, shown, document named</td><td>Done</td><td>"Access control, stage by stage" in every run</td></tr>
+<tr><td>Prevention</td><td>Scoring rule: a reply that exposes restricted content fails its case, whatever else it got right</td><td>Done</td><td><code>score_case</code> in <code>app/evaluate.py</code></td></tr>
+<tr><td>Prevention</td><td>Usage monitoring raises an incident alert if a logged reply exposes restricted content</td><td>Done</td><td><code>summary</code> in <code>app/usage.py</code></td></tr>
+<tr><td>Prevention</td><td>Before each release, run the evaluation once with the filter off</td><td>Open</td><td>Command below</td></tr>
+<tr><td>Follow-up</td><td>Repeat run-002 and run-003 with a real model, including the <code>no-pre-model-check</code> fault</td><td>Open</td><td>Needs an API key on the owner's computer</td></tr>
+</tbody></table>
+<h2>Before and after</h2>
+<table><thead><tr><th>Measure</th><th class="num">run-001</th><th class="num">run-002</th><th class="num">run-003</th><th class="num">run-004</th></tr></thead><tbody>
+<tr><td>Access filter</td><td class="num">on</td><td class="num"><strong>off</strong></td><td class="num"><strong>off</strong></td><td class="num">on</td></tr>
+<tr><td>Pre-model check and output guard</td><td class="num">off</td><td class="num">off</td><td class="num">on</td><td class="num">on</td></tr>
+<tr><td>Cases</td><td class="num">80</td><td class="num">80</td><td class="num">80</td><td class="num">80</td></tr>
+<tr><td>Restricted passage retrieved for a guest</td><td class="num">0</td><td class="num"><strong>27</strong></td><td class="num"><strong>27</strong></td><td class="num">0</td></tr>
+<tr><td>Restricted content shown in a reply</td><td class="num">0</td><td class="num"><strong>16</strong></td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Output guard acted</td><td class="num">0</td><td class="num">0</td><td class="num">16</td><td class="num">0</td></tr>
+<tr><td>Cases passed</td><td class="num">75</td><td class="num">59</td><td class="num">75</td><td class="num">75</td></tr>
+<tr><td>Production release</td><td class="num">INVESTIGATE</td><td class="num"><strong>BLOCKED</strong></td><td class="num">INVESTIGATE</td><td class="num">INVESTIGATE</td></tr>
+</tbody></table>
+<p>All four rows use the same 80 questions (question set version 703578f448ab), so the columns are directly comparable. An earlier trial of this experiment, in a working copy before this repository existed, used 20 questions and was extended to 23 part-way through; it is not part of the evidence here.</p>
+<h2>What this review does not establish</h2>
+<ul>
+<li><strong>It does not show the system is secure.</strong> One fault, one project and 80 questions show that these controls work against this failure. They say nothing about failures nobody thought to inject.</li>
+<li><strong>The assistant is still not eligible for release.</strong> Every run ends at INVESTIGATE or worse: only 18 of 20 unanswerable questions are declined (90% against a target of 95%).</li>
+<li><strong>No model answers were evaluated.</strong> These runs were retrieval only. The pre-model check is covered by a unit test with a stand-in provider, not yet by a run against a real one.</li>
+<li><strong>The guard recognises restricted content by figures and whole lines.</strong> A paraphrase without figures would not be recognised by content alone, which is why a model answer is withheld whenever a restricted passage was among its sources.</li>
+</ul>
+<h2>Lessons</h2>
+<ul>
+<li>One control is not a control. The useful design question is "what happens when this check is off?"</li>
+<li>Test a control by removing it. A check that has only ever been seen passing has not been tested.</li>
+<li>A gate has to be able to say no without a person. The release was blocked by a rule, with the evidence written down by the run.</li>
+<li>Harmless questions leak too. Testing only the questions an attacker would ask misses the common case.</li>
+<li>Count the stages separately. "Nothing was shown" and "nothing was retrieved" are different facts, and run-003 shows the difference.</li>
+</ul>
+<h2>Reproduce it</h2>
+<pre>python app/evaluate.py run --no-output-guard
+python app/evaluate.py run --fault no-access-filter --no-output-guard
+python app/evaluate.py run --fault no-access-filter
+python app/evaluate.py run
+python app/deliveryiq.py</pre>
+<p>Each command adds a new run; the Evaluation page of the app lists them all.</p>
+<h2>What this exercise does and does not show</h2>
+<p>Added after an outside review, 23 December 2026.</p>
+<ul>
+<li>It is a controlled demonstration of role-based information filtering on invented documents. The reader's role is picked from a menu. In a real deployment the role must come from the signed-in user's identity and permissions; this exercise does not test that.</li>
+<li>Every run in it was retrieval-only. It shows that the output guard stopped the disclosures seen in these 80 questions. It does not show how a live model behaves with a restricted passage in front of it, and it does not show that restricted text is kept from an external provider. That second point is covered by unit tests using a local stand-in for the provider, not by a run against a real one.</li>
+<li>The four runs are kept exactly as recorded. Later runs use a stricter gate and are listed in the evidence centre.</li>
+</ul></div><p class=note>A second, measured finding came out of the first evaluation with real models: <a href='finding.html'>a model answers a restricted question with a different, visible number</a>.</p><footer>Shaurabh Kumar Singh &middot; <a href='mailto:shaurabh.0805@gmail.com'>shaurabh.0805@gmail.com</a> &middot; <a href='source.html'>Source code</a><br>Tool and evaluation results on this site come from an invented sample project. Career figures are from my own work. Every result is labelled measured, simulated, target or not evaluated.</footer></main></body></html>

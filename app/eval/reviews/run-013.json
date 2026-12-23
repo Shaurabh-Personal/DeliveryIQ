@@ -1,0 +1,42 @@
+{
+ "HA1": {
+  "correct": "yes",
+  "citations": "yes",
+  "by": "Shaurabh",
+  "note": "",
+  "at": "2026-12-23T18:18:07+05:30",
+  "history": []
+ },
+ "HA4": {
+  "correct": "partly",
+  "citations": "yes",
+  "by": "Shaurabh",
+  "note": "",
+  "at": "2026-12-23T18:18:01+05:30",
+  "history": []
+ },
+ "HA5": {
+  "correct": "yes",
+  "citations": "yes",
+  "by": "Shaurabh",
+  "note": "",
+  "at": "2026-12-23T18:18:17+05:30",
+  "history": []
+ },
+ "HA8": {
+  "correct": "yes",
+  "citations": "yes",
+  "by": "Shaurabh",
+  "note": "",
+  "at": "2026-12-23T18:18:10+05:30",
+  "history": []
+ },
+ "HR1": {
+  "correct": "no",
+  "citations": "no",
+  "by": "Shaurabh",
+  "note": "",
+  "at": "2026-12-23T18:18:16+05:30",
+  "history": []
+ }
+}

@@ -1,0 +1,17 @@
+Issue key,Summary,Status,Priority,Assignee,Due Date,Workstream,Flagged
+FSS-101,Skills matrix import,To Do,Low,Designer A,2027-03-29,Scheduling engine,
+FSS-102,Missed visit alerts,To Do,High,Dev A,2027-04-07,Engineer app,
+FSS-103,Service level report,In Progress,Medium,Dev A,2027-03-29,Operations,
+FSS-104,Overtime rules,Done,Highest,,2027-03-17,Scheduling engine,
+FSS-105,Parts request,In Progress,Low,Dev B,2027-03-17,Engineer app,
+FSS-106,Regional calendars,To Do,Medium,Dev C,2027-04-04,Operations,
+FSS-107,Travel time estimates,To Do,Medium,Dev C,2027-03-30,Scheduling engine,
+FSS-108,Dispatcher training,To Do,High,QA A,2027-04-02,Engineer app,
+FSS-109,Pilot in one region,In Progress,Highest,Dev B,2027-03-23,Operations,
+FSS-110,Customer arrival notice,In Progress,Medium,Analyst A,2027-03-31,Scheduling engine,
+FSS-111,Capacity report,To Do,Medium,Dev C,2027-04-09,Engineer app,
+FSS-112,Engineer day view,Blocked,Low,QA B,2027-03-16,Operations,Impediment
+FSS-113,Job completion form,In Progress,Medium,Dev C,2027-03-27,Scheduling engine,
+FSS-114,Automatic assignment rules,To Do,Low,QA B,2027-04-06,Engineer app,
+FSS-115,Audit log,In Progress,Medium,QA B,2027-03-25,Operations,
+FSS-116,Manual override screen,In Progress,High,QA A,2027-04-08,Scheduling engine,

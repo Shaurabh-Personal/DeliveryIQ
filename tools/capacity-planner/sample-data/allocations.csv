@@ -1,0 +1,12 @@
+Person,Project,Start,End,Days per week
+Dev A,Predictive maintenance pilot,2027-01-04,2027-02-05,4
+Dev A,Platform support,2027-01-04,2027-03-26,2
+Dev B,Predictive maintenance pilot,2027-01-04,2027-02-05,3
+Dev B,Customer portal upgrade,2027-01-18,2027-03-12,2
+Dev C,Customer portal upgrade,2027-01-04,2027-03-12,2
+AI Eng A,Predictive maintenance pilot,2027-01-04,2027-02-05,5
+AI Eng A,Model monitoring setup,2027-01-25,2027-02-19,2
+AI Eng B,Predictive maintenance pilot,2027-01-04,2027-02-05,3
+QA A,Predictive maintenance pilot,2027-01-04,2027-02-05,3
+QA A,Customer portal upgrade,2027-01-04,2027-03-12,2
+QA B,Predictive maintenance pilot,2027-01-18,2027-02-05,2

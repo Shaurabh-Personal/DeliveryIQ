@@ -1,0 +1,13 @@
+Task,Workstream,Planned start,Planned finish,Budget,Percent complete,Actual cost
+Collect device performance data,Predictive model,2026-12-07,2026-12-18,8000,100,8600
+Train first failure-prediction model,Predictive model,2026-12-21,2027-01-08,12000,100,14500
+Validate model against service history,Predictive model,2027-01-04,2027-01-13,6000,60,5200
+Handle missing sensor data,Predictive model,2027-01-11,2027-01-20,5000,30,1800
+Design alert screen,Service application,2026-12-14,2027-01-08,7000,100,6400
+Build alert API,Service application,2027-01-04,2027-01-19,9000,55,5600
+Integrate alerts with ticketing system,Service application,2027-01-18,2027-01-27,10000,0,0
+Role-based access and audit log,Service application,2027-01-20,2027-01-29,8000,0,0
+Test plan and acceptance criteria,Testing and rollout,2026-12-21,2027-01-07,5000,100,4700
+Regression suite for alert flows,Testing and rollout,2027-01-04,2027-01-12,6000,70,5100
+Pilot site training material,Testing and rollout,2027-01-18,2027-01-22,4000,0,0
+Pilot rollout to two sites,Testing and rollout,2027-01-25,2027-02-02,10000,0,0
