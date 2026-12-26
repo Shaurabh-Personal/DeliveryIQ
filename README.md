@@ -167,4 +167,4 @@ More commands, for the evaluation and the experiments, are in [`app/README.md`](
 
 ## How it was managed
 
-I am responsible for the requirements, the priorities, the acceptance criteria, validating the results on my own computer, reviewing the model answers and the release decision. The decisions, including the ones where I knowingly took the higher-risk option, are in the [decision log](./project-management/decision-log.md). What went wrong is in the [retrospective](./project-management/retrospective.md). Findings from outside reviews and what was done about each are in the [change log](./project-management/change-log.md).
+I am responsible for the requirements, the priorities, the acceptance criteria, validating the results on my own computer, reviewing the model answers and the release decision. The decisions, including the ones where I knowingly took the higher-risk option, are in the [decision log](./project-management/decision-log.md). What went wrong is in the [retrospective](./project-management/retrospective.md).
